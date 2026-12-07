@@ -1,12 +1,12 @@
 <!doctype html>
-<!-- SWEET PARK SINGLE-FILE ANDROID BUILD: customer storefront opens first; admin is accessed from the footer. -->
+<!-- SWEETPARK SINGLE-FILE ANDROID BUILD: customer storefront opens first; admin is accessed from the footer. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0a08">
-  <meta name="description" content="Sweet Park — discover something lovely for every craving and celebration.">
-  <title>Sweet Park | Complete Storefront & Admin</title>
+  <meta name="description" content="SWEETPARK — discover something lovely for every craving and celebration.">
+  <title>SWEETPARK | Complete Storefront & Admin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,6 +19,13 @@
 .topline span{color:var(--gold)}
 .site-header{height:76px;position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 max(26px,calc((100vw - 1200px)/2));background:rgba(11,10,8,.94);backdrop-filter:blur(15px);border-bottom:1px solid rgba(196,164,106,.16)}
 .brand{display:flex;flex-direction:column;line-height:1}.brand-main{font:500 25px var(--serif);letter-spacing:.19em;color:var(--cream)}.brand-sub{margin-top:8px;color:var(--gold);font-size:7px;letter-spacing:.28em;text-transform:uppercase}
+.site-header .brand{flex-direction:row;align-items:center;gap:11px}
+
+.site-header .brand-copy{display:flex;flex-direction:column;line-height:1}
+.site-header .brand-main{font-size:22px;letter-spacing:.12em}
+.powered-by{color:#a89f90;font-size:8px;letter-spacing:.12em;text-transform:none}
+.powered-by strong{color:var(--gold2);font-weight:600}
+
 .desktop-nav{display:flex;gap:33px}.desktop-nav a{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#d3cbbc;transition:color .2s}.desktop-nav a:hover{color:var(--gold2)}
 .header-actions{display:flex;align-items:center;gap:15px}.bag-button{position:relative;display:flex;align-items:center;gap:8px;padding:10px 0;background:none;border:0;color:var(--cream);font-size:9px;letter-spacing:.14em;text-transform:uppercase}.bag-button svg{width:18px;stroke:var(--gold2);fill:none;stroke-width:1.4}.bag-button b{display:grid;place-items:center;min-width:18px;height:18px;padding:0 4px;border-radius:50%;background:var(--gold);color:#17130c;font-size:9px}
 .mobile-menu-button{display:none;background:none;border:0;padding:8px}.mobile-menu-button span{display:block;width:22px;height:1px;background:var(--gold2);margin:6px}
@@ -28,10 +35,13 @@
 .hero h1{margin:25px 0 18px;font:500 clamp(53px,8vw,96px)/1.03 var(--serif);letter-spacing:.01em}.hero h1 em,.story-copy h2 em,.quote-content h2 em{color:var(--gold2);font-weight:400}.hero-description{max-width:430px;color:#c5bcad;font-size:13px;line-height:1.95}.hero-buttons{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:30px}
 .gold-button,.outline-button{min-height:47px;display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:0 20px;border:1px solid var(--gold);background:var(--gold);color:#16120b;font-size:8px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;transition:all .25s}.gold-button:hover{background:var(--gold2);border-color:var(--gold2);transform:translateY(-2px)}.gold-button span,.outline-button span{font-size:15px}.text-button{color:var(--cream);font-size:8px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding:0 0 7px}.hero-bottom-note{position:absolute;bottom:30px;left:max(25px,calc((100vw - 1160px)/2));display:flex;align-items:center;gap:12px;color:#c1b69f;font-size:7px;letter-spacing:.24em}.hero-bottom-note span{width:40px;height:1px;background:var(--gold)}.hero-side-mark{position:absolute;right:23px;top:50%;writing-mode:vertical-rl;color:rgba(227,201,146,.6);font-size:7px;letter-spacing:.25em}
 .section-pad{padding:105px 0}.section-shell{width:min(1160px,calc(100% - 50px));margin:0 auto}.story-section{background:#15120e}.story-layout{display:grid;grid-template-columns:1fr 1fr;gap:78px;align-items:center}.story-photo{position:relative;min-height:510px}.story-photo img{width:100%;height:510px;object-fit:cover;filter:brightness(.8) saturate(.82)}.photo-frame{position:absolute;inset:17px;border:1px solid rgba(227,201,146,.48);pointer-events:none}.story-copy h2{margin:20px 0;font:500 clamp(38px,5vw,59px)/1.12 var(--serif)}.story-copy p{color:#b4aa9a;font-size:12px;line-height:2;margin:0 0 16px}.signature{margin-top:27px;color:#b7a37b;font:italic 15px var(--serif)}.signature span{display:block;color:var(--gold2);font-size:23px}
-.collection-section{background:var(--bg)}.section-title{text-align:center;max-width:650px;margin:0 auto 43px}.section-title h2{font:500 clamp(35px,5vw,56px)/1.1 var(--serif);margin:18px 0 11px}.section-title p{color:var(--muted);font-size:12px;margin:0}.collection-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:17px;margin-bottom:25px;border-bottom:1px solid var(--line)}.category-list{display:flex;gap:7px;flex-wrap:wrap}.category-chip{padding:8px 13px;border:1px solid rgba(196,164,106,.28);background:transparent;color:#c2b8a7;font-size:8px;letter-spacing:.13em;text-transform:uppercase}.category-chip.active,.category-chip:hover{background:var(--gold);border-color:var(--gold);color:#17130c}.search-box{display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--gold);padding:6px 0}.search-box svg{width:16px;fill:none;stroke:var(--gold);stroke-width:1.5}.search-box input{width:175px;border:0;outline:0;background:transparent;color:var(--cream);font-size:10px}.search-box input::placeholder{color:#857d70}
+.collection-section{background:var(--bg)}.section-title{text-align:center;max-width:650px;margin:0 auto 43px}.section-title h2{font:500 clamp(35px,5vw,56px)/1.1 var(--serif);margin:18px 0 11px}.section-title p{color:var(--muted);font-size:12px;margin:0}.collection-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:17px;margin-bottom:25px;border-bottom:1px solid var(--line)}.category-list{display:flex;gap:7px;flex-wrap:wrap}.category-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 7px;border:1px solid rgba(196,164,106,.28);background:transparent;color:#c2b8a7;font-size:8px;letter-spacing:.13em;text-transform:uppercase}.category-chip-image,.category-chip-placeholder{width:30px;height:30px;flex:0 0 30px;border-radius:50%;object-fit:cover;background:#2a2117}.category-chip-placeholder{display:grid;place-items:center;color:var(--gold2);font-size:15px}.category-chip.active,.category-chip:hover{background:var(--gold);border-color:var(--gold);color:#17130c}.category-chip.active .category-chip-placeholder,.category-chip:hover .category-chip-placeholder{color:#17130c}.search-box{display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--gold);padding:6px 0}.search-box svg{width:16px;fill:none;stroke:var(--gold);stroke-width:1.5}.search-box input{width:175px;border:0;outline:0;background:transparent;color:var(--cream);font-size:10px}.search-box input::placeholder{color:#857d70}
 .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.product-card{background:#15120e;border:1px solid rgba(196,164,106,.16);transition:transform .35s,border-color .35s,box-shadow .35s;overflow:hidden}.product-card:hover{transform:translateY(-7px);border-color:rgba(196,164,106,.55);box-shadow:0 18px 45px rgba(0,0,0,.3)}.product-image-wrap{height:285px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 35%,#4b3924,#211a12 62%,#15120e)}.product-image-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.product-card:hover .product-image-wrap img{transform:scale(1.055)}.product-placeholder{height:100%;display:grid;place-items:center;color:var(--gold2);font:italic 34px var(--serif);letter-spacing:.12em}.product-ribbon{position:absolute;left:13px;top:13px;padding:6px 9px;background:rgba(8,7,5,.82);border:1px solid rgba(196,164,106,.45);color:var(--gold2);font-size:7px;letter-spacing:.16em;text-transform:uppercase}.product-card-body{padding:19px}.product-category{color:var(--gold);font-size:7px;letter-spacing:.22em;text-transform:uppercase}.product-card h3{font:500 22px/1.25 var(--serif);margin:8px 0}.product-description{min-height:42px;color:#a89e8e;font-size:10px;line-height:1.8;margin:0 0 16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.product-card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:14px}.product-price{font:500 19px var(--serif);color:var(--gold2)}.add-button{border:1px solid var(--gold);background:transparent;color:var(--gold2);padding:9px 11px;font-size:7px;letter-spacing:.13em;text-transform:uppercase;transition:all .2s}.add-button:hover{background:var(--gold);color:#17130c}.details-button{margin-top:10px;padding:4px 0;border:0;background:none;color:#c4b9a6;font-size:8px;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-decoration-color:rgba(196,164,106,.5);text-underline-offset:4px}.collection-empty{grid-column:1/-1;text-align:center;padding:65px 20px;border:1px dashed rgba(196,164,106,.3);background:rgba(255,255,255,.012)}.empty-ornament{color:var(--gold);font-size:27px}.collection-empty h3{font:27px var(--serif);margin:10px 0}.collection-empty p{font-size:11px;color:var(--muted);margin:0}
 .quote-banner{min-height:430px;position:relative;display:grid;place-items:center;text-align:center;background:#17120d url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85") center 46%/cover no-repeat}.quote-overlay{position:absolute;inset:0;background:rgba(5,5,4,.73)}.quote-content{position:relative;padding:75px 20px}.quote-content h2{font:500 clamp(38px,5vw,60px)/1.12 var(--serif);margin:20px 0 27px}.outline-button{background:transparent;color:var(--cream);border-color:rgba(227,201,146,.65)}.outline-button:hover{background:var(--gold);color:#17130c}.promise-strip{display:grid;grid-template-columns:repeat(3,1fr);background:#12100d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.promise-item{text-align:center;padding:34px 15px;border-right:1px solid rgba(196,164,106,.15)}.promise-item:last-child{border:0}.promise-item>span{font:27px var(--serif);color:var(--gold)}.promise-item h3{font:19px var(--serif);margin:6px 0}.promise-item p{font-size:9px;color:var(--muted);margin:0}
-.site-footer{background:#070706;padding:58px 0 20px}.footer-layout{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:38px}.footer-brand p,.footer-column p{max-width:270px;color:#8e877c;font-size:10px;line-height:1.9}.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.footer-column h4{color:var(--gold2);font-size:8px;letter-spacing:.2em;margin:0 0 6px}.footer-column a,.footer-column button,.footer-column span{padding:0;border:0;background:none;color:#a89f90;font-size:10px}.footer-column a:hover,.footer-column button:hover{color:var(--gold2)}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:17px;border-top:1px solid rgba(196,164,106,.16);color:#716b61;font-size:7px;letter-spacing:.16em}
+.site-footer{background:#070706;padding:58px 0 20px}.footer-layout{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:38px}
+.footer-logo{display:block;width:112px;height:78px;object-fit:contain;object-position:left center;background:#fff;padding:3px;border:1px solid rgba(196,164,106,.25);border-radius:2px;margin:0 0 18px}
+.footer-brand>.brand{display:inline-flex}
+.footer-brand p,.footer-column p{max-width:270px;color:#8e877c;font-size:10px;line-height:1.9}.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:9px}.footer-column h4{color:var(--gold2);font-size:8px;letter-spacing:.2em;margin:0 0 6px}.footer-column a,.footer-column button,.footer-column span{padding:0;border:0;background:none;color:#a89f90;font-size:10px}.footer-column a:hover,.footer-column button:hover{color:var(--gold2)}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:17px;border-top:1px solid rgba(196,164,106,.16);color:#716b61;font-size:7px;letter-spacing:.16em}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.12s}.delay-2{transition-delay:.24s}.delay-3{transition-delay:.36s}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes introRise{from{transform:scale(.97)}to{transform:scale(1)}}@keyframes ruleGrow{to{width:100%}}
 .drawer-backdrop,.modal-backdrop,.admin-modal-backdrop{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);opacity:0;visibility:hidden;transition:all .25s}.drawer-backdrop.open,.modal-backdrop.open,.admin-modal-backdrop.open{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:80;right:0;top:0;width:min(460px,100%);height:100dvh;display:flex;flex-direction:column;background:#17140f;border-left:1px solid var(--line);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:var(--shadow)}.cart-drawer.open{transform:translateX(0)}.drawer-heading{display:flex;align-items:center;justify-content:space-between;padding:23px;border-bottom:1px solid var(--line)}.drawer-heading h2{font:28px var(--serif);margin:6px 0 0}.close-icon{width:36px;height:36px;background:transparent;border:1px solid var(--line);color:var(--cream);font-size:22px}.cart-lines{flex:1;overflow:auto;padding:15px 23px}.cart-line{display:grid;grid-template-columns:74px 1fr auto;gap:13px;padding:14px 0;border-bottom:1px solid rgba(196,164,106,.15)}.cart-line img,.cart-line-placeholder{width:74px;height:82px;object-fit:cover;background:#2b2115}.cart-line-placeholder{display:grid;place-items:center;color:var(--gold);font:italic 19px var(--serif)}.cart-line h4{font:17px var(--serif);margin:1px 0 3px}.cart-line small{font-size:9px;color:var(--muted)}.quantity-control{display:flex;align-items:center;gap:9px;margin-top:8px}.quantity-control button{width:24px;height:24px;border:1px solid var(--line);background:none;color:var(--cream)}.quantity-control span{font-size:10px}.remove-line{border:0;background:none;color:#b19d80;text-decoration:underline;font-size:9px}.cart-summary{padding:20px 23px 25px;border-top:1px solid var(--line);background:#100e0b}.summary-row{display:flex;justify-content:space-between;margin:7px 0;color:#bdb3a2;font-size:11px}.summary-row.total{border-top:1px solid var(--line);padding-top:12px;margin-top:13px;color:var(--cream);font:22px var(--serif)}.summary-note{color:#8f877b;font-size:9px;line-height:1.7}.full-width{width:100%}
@@ -42,16 +52,16 @@
 .admin-welcome{display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:35px}.admin-welcome h1{font:500 clamp(30px,4vw,44px)/1.15 var(--serif);margin:12px 0}.admin-welcome h1 em{color:var(--gold2);font-weight:400}.admin-welcome p{color:var(--muted);font-size:11px;margin:0}.admin-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:27px}.admin-tab{padding:12px 17px;border:0;border-bottom:2px solid transparent;background:transparent;color:#a99f8f;font-size:9px;letter-spacing:.13em;text-transform:uppercase}.admin-tab.active{color:var(--gold2);border-bottom-color:var(--gold)}.admin-tab b{margin-left:4px;color:var(--gold2)}
 .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:25px}.stat-card{padding:20px;background:#17140f;border:1px solid var(--line)}.stat-card span{color:var(--muted);font-size:8px;letter-spacing:.15em;text-transform:uppercase}.stat-card strong{display:block;margin-top:8px;color:var(--gold2);font:30px var(--serif)}.admin-panel{padding:22px;background:#15120e;border:1px solid rgba(196,164,106,.18);margin-bottom:20px}.admin-panel-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:15px}.admin-panel h2{font:24px var(--serif);margin:0}.admin-panel p{color:var(--muted);font-size:10px}.admin-primary{padding:10px 14px;border:1px solid var(--gold);background:var(--gold);color:#17130c;font-size:8px;letter-spacing:.14em;text-transform:uppercase}.admin-secondary{padding:9px 12px;border:1px solid var(--line);background:transparent;color:var(--gold2);font-size:8px;letter-spacing:.1em;text-transform:uppercase}.admin-danger{color:var(--red);border-color:rgba(213,139,126,.4)}.admin-list-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid rgba(196,164,106,.13)}.admin-item-main{display:flex;align-items:center;gap:13px;min-width:0}.admin-thumb{width:54px;height:54px;object-fit:cover;background:#2a2117}.admin-thumb-placeholder{display:grid;place-items:center;color:var(--gold);font:italic 18px var(--serif)}.admin-item-main strong{display:block;font:17px var(--serif);overflow-wrap:anywhere}.admin-item-main small{display:block;color:var(--muted);font-size:9px}.admin-row-actions{display:flex;gap:6px;flex-shrink:0}.status-select{padding:7px 8px;background:#0d0c0a;color:var(--gold2);border:1px solid var(--line);font-size:9px}.admin-empty{padding:30px 15px;text-align:center;border:1px dashed var(--line);color:var(--muted);font-size:11px}.admin-empty strong{display:block;color:var(--cream);font:22px var(--serif);margin-bottom:5px}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.settings-card{padding:20px;background:#17140f;border:1px solid var(--line)}.settings-card h3{font:21px var(--serif);margin:0 0 16px}.settings-actions{display:flex;gap:9px;flex-wrap:wrap}.admin-modal-backdrop{z-index:110;display:grid;place-items:center;padding:16px}.admin-modal{width:min(720px,100%);max-height:92dvh;overflow:auto;background:#191611;border:1px solid var(--line);box-shadow:var(--shadow);transform:translateY(15px);transition:transform .25s}.admin-modal-backdrop.open .admin-modal{transform:translateY(0)}.admin-modal .modal-body{padding:22px}.photo-preview{width:100%;max-height:220px;object-fit:contain;background:#0d0c0a;border:1px solid var(--line);margin:8px 0 14px}.check-label{display:flex;align-items:center;gap:9px;color:#d5cbb9;font-size:10px}.admin-notice{padding:13px 15px;border:1px solid rgba(196,164,106,.3);background:rgba(196,164,106,.06);color:#b9ad98;font-size:9px;line-height:1.7;margin:14px 0}.order-meta{color:var(--muted);font-size:9px;line-height:1.8;margin-top:5px}.password-change{max-width:430px}
 @media(max-width:900px){.desktop-nav{gap:17px}.desktop-nav a{font-size:8px}.story-layout{gap:40px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-layout{grid-template-columns:1.3fr 1fr 1fr}.footer-column:last-child{grid-column:2/-1}.stat-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:640px){.topline{font-size:6px;letter-spacing:.13em}.site-header{height:66px;padding:0 17px}.brand-main{font-size:21px}.brand-sub{font-size:6px}.desktop-nav{display:none}.mobile-menu-button{display:block}.mobile-nav{position:fixed;z-index:19;top:95px;left:0;right:0;display:grid;gap:15px;padding:20px 23px;background:#100e0b;border-bottom:1px solid var(--line);transform:translateY(-10px);opacity:0;visibility:hidden;transition:all .2s}.mobile-nav.open{transform:translateY(0);opacity:1;visibility:visible}.mobile-nav a,.mobile-nav button{padding:4px 0;border:0;background:none;color:var(--cream);text-align:left;font-size:9px;letter-spacing:.17em;text-transform:uppercase}.mobile-nav button{color:var(--gold2)}.hero{min-height:650px;background-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(5,5,4,.92),rgba(5,5,4,.55)),linear-gradient(0deg,rgba(5,5,4,.7),transparent)}.hero-content{width:calc(100% - 38px);padding:85px 0 105px}.hero h1{font-size:clamp(49px,14vw,73px)}.hero-description{max-width:340px;font-size:11px}.hero-buttons{gap:17px}.gold-button{min-height:44px;padding:0 14px;font-size:7px}.hero-side-mark{display:none}.hero-bottom-note{left:20px}.section-pad{padding:75px 0}.section-shell{width:calc(100% - 36px)}.story-layout{grid-template-columns:1fr;gap:30px}.story-photo,.story-photo img{height:360px;min-height:360px}.story-copy h2{font-size:40px}.collection-toolbar{align-items:flex-start}.category-list{gap:5px}.category-chip{padding:7px 9px;font-size:7px}.search-box{width:100%}.search-box input{width:100%}.product-grid{grid-template-columns:1fr 1fr;gap:11px}.product-image-wrap{height:180px}.product-card-body{padding:13px 11px}.product-card h3{font-size:17px}.product-description{font-size:9px;min-height:34px}.product-card-foot{align-items:flex-start;flex-direction:column}.product-price{font-size:17px}.add-button{width:100%;padding:9px 5px}.details-button{font-size:7px}.quote-banner{min-height:360px}.promise-strip{grid-template-columns:1fr}.promise-item{padding:22px;border-right:0;border-bottom:1px solid rgba(196,164,106,.15)}.footer-layout{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.footer-column:last-child{grid-column:auto}.footer-bottom{flex-direction:column;gap:8px}.detail-grid,.form-grid,.settings-grid{grid-template-columns:1fr}.detail-photo{aspect-ratio:16/10}.modal-body{padding:16px}.cart-drawer{width:100%}.admin-topbar{height:66px;padding:0 16px}.admin-topbar .brand-main{font-size:18px}.admin-view-link{font-size:7px}.admin-main{width:calc(100% - 30px);padding:30px 0 60px}.login-panel{padding:27px 20px;margin:15px auto}.admin-welcome{align-items:flex-start;flex-direction:column}.admin-welcome .gold-button{width:100%}.admin-tabs{overflow:auto;flex-wrap:nowrap}.admin-tab{white-space:nowrap;padding:11px 12px}.stat-grid{gap:8px}.stat-card{padding:14px}.stat-card strong{font-size:25px}.admin-panel{padding:15px}.admin-panel-head{align-items:flex-start;flex-direction:column}.admin-list-row{align-items:flex-start;flex-direction:column}.admin-row-actions{width:100%}.admin-row-actions>*{flex:1}.admin-item-main{width:100%}.admin-modal .modal-body{padding:16px}}
+@media(max-width:640px){.topline{font-size:6px;letter-spacing:.13em}.site-header{height:66px;padding:0 17px}.brand-main{font-size:21px}.brand-sub{font-size:6px}.desktop-nav{display:none}.mobile-menu-button{display:block}.mobile-nav{position:fixed;z-index:19;top:95px;left:0;right:0;display:grid;gap:15px;padding:20px 23px;background:#100e0b;border-bottom:1px solid var(--line);transform:translateY(-10px);opacity:0;visibility:hidden;transition:all .2s}.mobile-nav.open{transform:translateY(0);opacity:1;visibility:visible}.mobile-nav a,.mobile-nav button{padding:4px 0;border:0;background:none;color:var(--cream);text-align:left;font-size:9px;letter-spacing:.17em;text-transform:uppercase}.mobile-nav button{color:var(--gold2)}.hero{min-height:650px;background-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(5,5,4,.92),rgba(5,5,4,.55)),linear-gradient(0deg,rgba(5,5,4,.7),transparent)}.hero-content{width:calc(100% - 38px);padding:85px 0 105px}.hero h1{font-size:clamp(49px,14vw,73px)}.hero-description{max-width:340px;font-size:11px}.hero-buttons{gap:17px}.gold-button{min-height:44px;padding:0 14px;font-size:7px}.hero-side-mark{display:none}.hero-bottom-note{left:20px}.section-pad{padding:75px 0}.section-shell{width:calc(100% - 36px)}.story-layout{grid-template-columns:1fr;gap:30px}.story-photo,.story-photo img{height:360px;min-height:360px}.story-copy h2{font-size:40px}.collection-toolbar{align-items:flex-start}.category-list{gap:5px}.category-chip{padding:5px 8px 5px 5px;font-size:7px;gap:6px}.category-chip-image,.category-chip-placeholder{width:25px;height:25px;flex-basis:25px}.search-box{width:100%}.search-box input{width:100%}.product-grid{grid-template-columns:1fr 1fr;gap:11px}.product-image-wrap{height:180px}.product-card-body{padding:13px 11px}.product-card h3{font-size:17px}.product-description{font-size:9px;min-height:34px}.product-card-foot{align-items:flex-start;flex-direction:column}.product-price{font-size:17px}.add-button{width:100%;padding:9px 5px}.details-button{font-size:7px}.quote-banner{min-height:360px}.promise-strip{grid-template-columns:1fr}.promise-item{padding:22px;border-right:0;border-bottom:1px solid rgba(196,164,106,.15)}.footer-layout{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.footer-logo{width:96px;height:68px;margin-bottom:14px}.footer-column:last-child{grid-column:auto}.footer-bottom{flex-direction:column;gap:8px}.detail-grid,.form-grid,.settings-grid{grid-template-columns:1fr}.detail-photo{aspect-ratio:16/10}.modal-body{padding:16px}.cart-drawer{width:100%}.admin-topbar{height:66px;padding:0 16px}.admin-topbar .brand-main{font-size:18px}.admin-view-link{font-size:7px}.admin-main{width:calc(100% - 30px);padding:30px 0 60px}.login-panel{padding:27px 20px;margin:15px auto}.admin-welcome{align-items:flex-start;flex-direction:column}.admin-welcome .gold-button{width:100%}.admin-tabs{overflow:auto;flex-wrap:nowrap}.admin-tab{white-space:nowrap;padding:11px 12px}.stat-grid{gap:8px}.stat-card{padding:14px}.stat-card strong{font-size:25px}.admin-panel{padding:15px}.admin-panel-head{align-items:flex-start;flex-direction:column}.admin-list-row{align-items:flex-start;flex-direction:column}.admin-row-actions{width:100%}.admin-row-actions>*{flex:1}.admin-item-main{width:100%}.admin-modal .modal-body{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
   
 [hidden]{display:none!important} .connection-error{color:#f0d4ad;text-align:center;padding:20px} .connection-error button{margin-top:12px}
 
-/* Sweet Park customer journey refinements */
+/* SWEETPARK customer journey refinements */
 .nav-action{border:0;background:transparent;color:#d3cbbc;padding:0;font-size:9px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
 .nav-action:hover{color:var(--gold2)}
-.product-card{cursor:pointer}.product-card button{cursor:pointer}
+.product-card{cursor:pointer}.product-card button{cursor:pointer}.product-card:focus-within{outline:1px solid rgba(196,164,106,.55);outline-offset:3px}
 .fullpage-view{position:fixed;inset:0;z-index:150;overflow-y:auto;background:var(--bg);color:var(--cream);overscroll-behavior:contain}
 .fullpage-view[hidden]{display:none!important}
 body.fullpage-open{overflow:hidden}
@@ -72,7 +82,7 @@ body.fullpage-open{overflow:hidden}
 @media(max-width:640px){.fullpage-header{min-height:60px;padding:9px 12px}.fullpage-header>span{font-size:6px;letter-spacing:.12em}.fullpage-back,.fullpage-bag{padding:9px 8px;font-size:7px}.fullpage-content{width:calc(100% - 28px);padding:25px 0 55px}.fullpage-content.narrow{width:calc(100% - 26px)}.full-product{grid-template-columns:1fr;gap:14px}.full-product-photo{aspect-ratio:4/3;max-height:430px}.full-product-copy{padding:8px 0}.full-product-copy h1{font-size:39px}.full-product-actions{grid-template-columns:1fr}.order-progress{gap:2px}.order-progress-step{font-size:7px}.checkout-card,.track-card{padding:17px}.checkout-heading h1,.orders-heading h1{font-size:38px}}
 
 
-/* Sweet Park visual editor preview + homepage slider */
+/* SWEETPARK visual editor preview + homepage slider */
 .hero-slider-controls{position:absolute;right:max(24px,calc((100vw - 1160px)/2));bottom:24px;z-index:4;display:flex;align-items:center;gap:10px}
 .hero-slider-controls[hidden]{display:none!important}
 .hero-slider-controls>button{width:34px;height:34px;border:1px solid rgba(227,201,146,.55);background:rgba(8,7,5,.55);color:var(--gold2);font-size:22px;line-height:1}
@@ -88,29 +98,58 @@ body.sp-editor-mode [data-sp-edit-key]:hover{outline:2px dashed var(--gold2);out
 body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!important;outline-offset:3px;box-shadow:0 0 0 5px rgba(196,164,106,.18)!important}
 @media(max-width:640px){.hero-slider-controls{right:18px;bottom:18px}.hero-slider-controls>button{width:30px;height:30px}}
 
+
+/* Customer phone/password authentication */
+.customer-auth{max-width:520px;margin:0 auto}
+.customer-auth-intro{margin:0 0 18px;color:var(--muted);font-size:11px;line-height:1.7}
+.customer-auth .form-field{margin-bottom:14px}
+.customer-auth .form-field label{display:block}
+.customer-auth .form-field input{min-height:45px;font-size:12px}
+.customer-auth-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.customer-auth-actions>*{flex:1}.customer-auth .admin-secondary{padding:11px 14px;border:1px solid var(--line);background:transparent;color:var(--gold2);font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.customer-auth-link{border:0;background:transparent;color:var(--gold2);padding:10px 4px;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.customer-auth-error{min-height:18px;color:#e7a59b;font-size:10px;line-height:1.5}
+.customer-auth-success{padding:11px 13px;border:1px solid rgba(196,164,106,.3);background:rgba(196,164,106,.07);color:var(--gold2);font-size:10px;line-height:1.6;margin-bottom:14px}
+.customer-auth-phone{color:var(--gold2);font-weight:600}
+.customer-account-card{padding:18px;border:1px solid var(--line);background:#100e0b}
+.customer-account-card strong{display:block;font:25px var(--serif);color:var(--cream);margin:8px 0}
+.customer-account-card p{color:var(--muted);font-size:10px;line-height:1.7}
+.customer-otp-input{letter-spacing:.35em;text-align:center;font-size:21px!important;font-weight:700}
+@media(max-width:640px){.customer-account-nav{display:none}.customer-auth-actions{flex-direction:column}.customer-auth-actions>*{width:100%}}
+
+
+@media(max-width:640px){
+  .site-header .brand{gap:7px}
+  
+  .site-header .brand-main{font-size:18px;letter-spacing:.09em}
+  .site-header .brand-sub{font-size:5px;letter-spacing:.16em;margin-top:6px}
+  .powered-by{font-size:7px;letter-spacing:.08em}
+}
 </style>
 </head>
 <body class="customer-page">
   <div id="storefrontRoot">
 
-  <div class="intro-screen" id="introScreen" aria-label="Sweet Park introduction">
+  <div class="intro-screen" id="introScreen" aria-label="SWEETPARK introduction">
     <div class="intro-content">
       <span class="intro-kicker" data-sp-edit-key="introKicker" data-sp-edit-label="Intro line">A little joy in every bite</span>
-      <div class="intro-name">SWEET <span>PARK</span></div>
+      <div class="intro-name">SWEET<span>PARK</span></div>
       <div class="intro-rule"><i></i></div>
       <p data-sp-edit-key="introTagline" data-sp-edit-label="Intro tagline">MADE WITH CARE · SHARED WITH LOVE</p>
     </div>
     <button class="intro-skip" id="skipIntro" type="button">Skip intro</button>
   </div>
 
-  <div class="topline"><span data-sp-edit-key="topline" data-sp-edit-label="Top announcement">A LITTLE JOY IN EVERY BITE ✦ MADE WITH CARE AT SWEET PARK</span></div>
+  <div class="topline"><span data-sp-edit-key="topline" data-sp-edit-label="Top announcement">A LITTLE JOY IN EVERY BITE ✦ MADE WITH CARE AT SWEETPARK</span></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Sweet Park home">
-      <span class="brand-main">SWEET PARK</span>
-      <span class="brand-sub" data-sp-edit-key="brandTagline" data-sp-edit-label="Header tagline">A little joy in every bite</span>
+    <a class="brand" href="#home" aria-label="SWEETPARK home">
+      <span class="brand-copy">
+        <span class="brand-main">SWEETPARK</span>
+        <span class="brand-sub" data-sp-edit-key="brandTagline" data-sp-edit-label="Header tagline">A little joy in every bite</span>
+      </span>
     </a>
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#home" data-sp-edit-key="navigation.home" data-sp-edit-label="Home navigation">Home</a><a href="#story" data-sp-edit-key="navigation.story" data-sp-edit-label="Story navigation">Our story</a><a href="#collection" data-sp-edit-key="navigation.collection" data-sp-edit-label="Collection navigation">Collection</a><a href="#contact" data-sp-edit-key="navigation.contact" data-sp-edit-label="Contact navigation">Contact</a><button type="button" class="nav-action" id="openMyOrders" data-sp-edit-key="navigation.myOrders" data-sp-edit-label="My Orders navigation">My Orders</button>
+      <a href="#home" data-sp-edit-key="navigation.home" data-sp-edit-label="Home navigation">Home</a><a href="#story" data-sp-edit-key="navigation.story" data-sp-edit-label="Story navigation">Our story</a><a href="#collection" data-sp-edit-key="navigation.collection" data-sp-edit-label="Collection navigation">Collection</a><a href="#contact" data-sp-edit-key="navigation.contact" data-sp-edit-label="Contact navigation">Contact</a><button type="button" class="nav-action" id="openMyOrders" data-sp-edit-key="navigation.myOrders" data-sp-edit-label="My Orders navigation">My Orders</button><button type="button" class="nav-action customer-account-nav" id="customerAccountButton">Account</button>
     </nav>
     <div class="header-actions">
       <button class="bag-button" id="openCart" type="button" aria-label="Open shopping bag">
@@ -121,7 +160,7 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
     </div>
   </header>
   <nav class="mobile-nav" id="mobileNav">
-    <a href="#home" data-sp-edit-key="navigation.home" data-sp-edit-label="Home navigation">Home</a><a href="#story" data-sp-edit-key="navigation.story" data-sp-edit-label="Story navigation">Our story</a><a href="#collection" data-sp-edit-key="navigation.collection" data-sp-edit-label="Collection navigation">Collection</a><a href="#contact" data-sp-edit-key="navigation.contact" data-sp-edit-label="Contact navigation">Contact</a><button type="button" id="mobileMyOrdersButton" data-sp-edit-key="navigation.myOrders" data-sp-edit-label="My Orders navigation">My orders</button>
+    <a href="#home" data-sp-edit-key="navigation.home" data-sp-edit-label="Home navigation">Home</a><a href="#story" data-sp-edit-key="navigation.story" data-sp-edit-label="Story navigation">Our story</a><a href="#collection" data-sp-edit-key="navigation.collection" data-sp-edit-label="Collection navigation">Collection</a><a href="#contact" data-sp-edit-key="navigation.contact" data-sp-edit-label="Contact navigation">Contact</a><button type="button" id="mobileMyOrdersButton" data-sp-edit-key="navigation.myOrders" data-sp-edit-label="My Orders navigation">My orders</button><button type="button" id="mobileCustomerAccountButton">My account</button>
     <button type="button" id="mobileCartButton">View shopping bag</button>
   </nav>
 
@@ -129,7 +168,7 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
     <section class="hero" id="home" data-sp-edit-key="heroSlides.0.image" data-sp-edit-type="image" data-sp-edit-label="Hero background photo">
       <div class="hero-shade"></div>
       <div class="hero-content">
-        <div class="eyebrow reveal" data-sp-edit-key="heroSlides.0.eyebrow" data-sp-edit-label="Hero eyebrow">WELCOME TO SWEET PARK</div>
+        <div class="eyebrow reveal" data-sp-edit-key="heroSlides.0.eyebrow" data-sp-edit-label="Hero eyebrow">WELCOME TO SWEETPARK</div>
         <h1 class="reveal delay-1"><span data-sp-edit-key="heroSlides.0.title" data-sp-edit-label="Hero heading">A taste of</span><br><em data-sp-edit-key="heroSlides.0.highlight" data-sp-edit-label="Hero highlighted heading">something special.</em></h1>
         <p class="hero-description reveal delay-2" data-sp-edit-key="heroSlides.0.description" data-sp-edit-label="Hero description">Discover lovely treats and thoughtful creations for everyday moments, little celebrations and everything worth sharing.</p>
         <div class="hero-buttons reveal delay-3">
@@ -138,7 +177,7 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
         </div>
       </div>
       <div class="hero-bottom-note"><span></span> <b data-sp-edit-key="heroSlides.0.bottomNote" data-sp-edit-label="Hero bottom note">SCROLL TO DISCOVER</b></div>
-      <div class="hero-side-mark" data-sp-edit-key="heroSlides.0.sideMark" data-sp-edit-label="Hero side label">SWEET MOMENTS · EST. SWEET PARK</div>
+      <div class="hero-side-mark" data-sp-edit-key="heroSlides.0.sideMark" data-sp-edit-label="Hero side label">SWEET MOMENTS · EST. SWEETPARK</div>
       <div class="hero-slider-controls" id="heroSliderControls" hidden>
         <button type="button" data-hero-prev aria-label="Previous hero slide">‹</button>
         <div id="heroSlideDots" aria-label="Hero slides"></div>
@@ -155,9 +194,9 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
         <div class="story-copy reveal delay-1">
           <div class="eyebrow" data-sp-edit-key="story.eyebrow" data-sp-edit-label="Story eyebrow">A LITTLE ABOUT US</div>
           <h2><span data-sp-edit-key="story.title" data-sp-edit-label="Story heading">Made for moments</span><br><em data-sp-edit-key="story.highlight" data-sp-edit-label="Story highlighted heading">that matter.</em></h2>
-          <p data-sp-edit-key="story.paragraph1" data-sp-edit-label="Story paragraph one">At Sweet Park, we believe a thoughtful treat can turn an ordinary moment into a lovely memory. Explore our growing collection and find something made for you.</p>
+          <p data-sp-edit-key="story.paragraph1" data-sp-edit-label="Story paragraph one">At SWEETPARK, we believe a thoughtful treat can turn an ordinary moment into a lovely memory. Explore our growing collection and find something made for you.</p>
           <p data-sp-edit-key="story.paragraph2" data-sp-edit-label="Story paragraph two">Every product can have its own photo, description and ingredient details, so you can choose with confidence.</p>
-          <div class="signature"><span class="signature-lead" data-sp-edit-key="story.signatureLead" data-sp-edit-label="Signature introduction">With love,</span> <span data-sp-edit-key="story.signatureName" data-sp-edit-label="Signature name">Sweet Park</span></div>
+          <div class="signature"><span class="signature-lead" data-sp-edit-key="story.signatureLead" data-sp-edit-label="Signature introduction">With love,</span> <span data-sp-edit-key="story.signatureName" data-sp-edit-label="Signature name">SWEETPARK</span></div>
         </div>
       </div>
     </section>
@@ -165,7 +204,7 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
     <section class="collection-section section-pad" id="collection">
       <div class="section-shell">
         <div class="section-title reveal">
-          <div class="eyebrow centered" data-sp-edit-key="collection.eyebrow" data-sp-edit-label="Collection eyebrow">THE SWEET PARK COLLECTION</div>
+          <div class="eyebrow centered" data-sp-edit-key="collection.eyebrow" data-sp-edit-label="Collection eyebrow">THE SWEETPARK COLLECTION</div>
           <h2 data-sp-edit-key="collection.title" data-sp-edit-label="Collection heading">From our collection</h2>
           <p data-sp-edit-key="collection.description" data-sp-edit-label="Collection description">Find your next favourite. Select a product to discover its details and ingredients.</p>
         </div>
@@ -182,7 +221,7 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
           <div class="collection-empty">
             <span class="empty-ornament">✦</span>
             <h3>Loading our collection…</h3>
-            <p>Connecting to Sweet Park.</p>
+            <p>Connecting to SWEETPARK.</p>
           </div>
         </div>
       </div>
@@ -207,14 +246,15 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
   <footer class="site-footer" id="contact">
     <div class="section-shell footer-layout">
       <div class="footer-brand">
-        <a class="brand" href="#home"><span class="brand-main">SWEET PARK</span><span class="brand-sub" data-sp-edit-key="footer.tagline" data-sp-edit-label="Footer tagline">A little joy in every bite</span></a>
-        <p data-sp-edit-key="footer.description" data-sp-edit-label="Footer description">A lovely place to discover something special. Thank you for visiting Sweet Park.</p>
+        <img class="footer-logo" src="data:image/jpeg;base64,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" alt="SWEETPARK (PVT) LTD logo">
+        <a class="brand" href="#home"><span class="brand-main">SWEETPARK</span><span class="brand-sub" data-sp-edit-key="footer.tagline" data-sp-edit-label="Footer tagline">A little joy in every bite</span></a>
+        <p data-sp-edit-key="footer.description" data-sp-edit-label="Footer description">A lovely place to discover something special. Thank you for visiting SWEETPARK.</p>
       </div>
       <div class="footer-column"><h4>EXPLORE</h4><a href="#home">Home</a><a href="#story">Our story</a><a href="#collection">Collection</a></div>
-      <div class="footer-column"><h4>ORDERS</h4><button type="button" id="footerOpenCart">Shopping bag</button><button type="button" id="footerMyOrders">My orders</button><span>Delivery · Takeaway</span><span>Cash on delivery</span></div>
+      <div class="footer-column"><h4>ORDERS</h4><button type="button" id="footerOpenCart">Shopping bag</button><button type="button" id="footerMyOrders">My orders</button><button type="button" id="footerCustomerAccount">My account</button><span>Delivery · Takeaway</span><span>Cash on delivery</span></div>
       <div class="footer-column"><h4>CONTACT</h4><p>Contact details will be added here.</p></div>
     </div>
-    <div class="section-shell footer-bottom"><span>© <span id="currentYear"></span> SWEET PARK. ALL RIGHTS RESERVED.</span><span>MADE WITH CARE.</span></div>
+    <div class="section-shell footer-bottom"><span>© <span id="currentYear"></span> SWEETPARK. ALL RIGHTS RESERVED.</span><span>MADE WITH CARE.</span><span class="powered-by">Powered by <strong>SWEETPARK (PVT) LTD</strong></span></div>
   </footer>
 
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
@@ -226,22 +266,22 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
 
   <div class="modal-backdrop" id="modalBackdrop" hidden>
     <section class="content-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-heading"><h2 id="modalTitle">Sweet Park</h2><button type="button" class="close-icon" id="closeModal" aria-label="Close">×</button></div>
+      <div class="modal-heading"><h2 id="modalTitle">SWEETPARK</h2><button type="button" class="close-icon" id="closeModal" aria-label="Close">×</button></div>
       <div class="modal-body" id="modalBody"></div>
     </section>
   </div>
 
 
   <section class="fullpage-view" id="productPage" hidden aria-label="Product details">
-    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="close-fullpage">← BACK TO COLLECTION</button><span>SWEET PARK · PRODUCT</span><button type="button" class="fullpage-bag" data-action="open-cart">BAG <b id="detailCartCount">0</b></button></header>
+    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="close-fullpage">← BACK TO COLLECTION</button><span>SWEETPARK · PRODUCT</span><button type="button" class="fullpage-bag" data-action="open-cart">BAG <b id="detailCartCount">0</b></button></header>
     <div class="fullpage-content" id="productPageBody"></div>
   </section>
   <section class="fullpage-view" id="checkoutPage" hidden aria-label="Checkout">
-    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="checkout-back">← BACK TO BAG</button><span>SWEET PARK · CHECKOUT</span><span class="fullpage-step">SECURE ORDER</span></header>
+    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="checkout-back">← BACK TO BAG</button><span>SWEETPARK · CHECKOUT</span><span class="fullpage-step">SECURE ORDER</span></header>
     <div class="fullpage-content narrow" id="checkoutPageBody"></div>
   </section>
   <section class="fullpage-view" id="myOrdersPage" hidden aria-label="My orders">
-    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="close-fullpage">← BACK TO STORE</button><span>SWEET PARK · MY ORDERS</span><span class="fullpage-step">ORDER TRACKING</span></header>
+    <header class="fullpage-header"><button type="button" class="fullpage-back" data-action="close-fullpage">← BACK TO STORE</button><span>SWEETPARK · MY ORDERS</span><span class="fullpage-step">ORDER TRACKING</span></header>
     <div class="fullpage-content narrow" id="myOrdersPageBody"></div>
   </section>
 
@@ -254,26 +294,28 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
 "use strict";
 const SUPABASE_URL="https://mvchywulqcbcnwtdihff.supabase.co";
 const PUBLIC_KEY="sb_publishable_fqKqpKDXxPerMRz2xaFAjA_2LzKkQou";
-const CART_KEY="sweetPark_cloud_cart_v1";
-const emptyStore=()=>({products:[],orders:[],settings:{deliveryFee:0,deliveryFeeSet:false,currency:"LKR"}});
+const CART_KEY="sweetPark_guest_cart_v2";
+const emptyStore=()=>({products:[],categories:[],orders:[],settings:{deliveryFee:0,deliveryFeeSet:false,currency:"LKR"}});
 let store=emptyStore(), token="", adminEmail="", admin=false;
-const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brandText=value=>String(value??"").replace(/\bSWEET\s+PARK\b/gi,"SWEETPARK");
+const esc=value=>brandText(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeImage=value=>{try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:"";}catch{return "";}};
 const makeId=()=>{const a=crypto.getRandomValues(new Uint8Array(16));a[6]=(a[6]&15)|64;a[8]=(a[8]&63)|128;const s=[...a].map(n=>n.toString(16).padStart(2,"0")).join("");return s.slice(0,8)+"-"+s.slice(8,12)+"-"+s.slice(12,16)+"-"+s.slice(16,20)+"-"+s.slice(20);};
 let memoryCart=[];
-const readCart=()=>{try{const raw=JSON.parse(localStorage.getItem(CART_KEY)||"[]");return Array.isArray(raw)?raw.filter(x=>x&&typeof x.id==="string"&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99):[];}catch{return memoryCart;}};
+const cleanCart=value=>Array.isArray(value)?value.filter(x=>x&&typeof x.id==="string"&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99).slice(0,50).map(({id,qty})=>({id,qty})):[];
+const readCart=()=>{try{return cleanCart(JSON.parse(localStorage.getItem(CART_KEY)||"[]"));}catch{return cleanCart(memoryCart);}};
 const writeCart=cart=>{memoryCart=cart;try{localStorage.setItem(CART_KEY,JSON.stringify(cart));}catch{}return true;};
 const readStore=()=>store;
-async function request(path,{method="GET",body,auth=false,prefer,form=false}={}){
+async function request(path,{method="GET",body,auth=false,accessToken,prefer,form=false}={}){
   if(auth&&!token)throw new Error("Please sign in first.");
   const headers={"apikey":PUBLIC_KEY};
-  if(auth)headers.Authorization="Bearer "+token;
+  if(accessToken)headers.Authorization="Bearer "+accessToken;else if(auth)headers.Authorization="Bearer "+token;
   if(body!==undefined&&!form)headers["Content-Type"]="application/json";
   if(prefer)headers.Prefer=prefer;
   const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),18000);
   let r;
   try{r=await fetch(SUPABASE_URL+path,{method,headers,body:body===undefined?undefined:form?body:JSON.stringify(body),signal:controller.signal});}
-  catch{throw new Error("Cannot reach Sweet Park's server. Check your internet connection and try again.");}
+  catch{throw new Error("Cannot reach SWEETPARK's server. Check your internet connection and try again.");}
   finally{clearTimeout(timer);}
   const raw=await r.text();let data=null;try{data=raw?JSON.parse(raw):null;}catch{}
   if(!r.ok)throw new Error(data?.message||data?.msg||data?.error_description||"Server request failed ("+r.status+").");
@@ -288,22 +330,197 @@ async function list(table,params,auth){
   }return all;
 }
 const mapProduct=p=>({id:p.id,name:p.name,price:Number(p.price),category:p.category,description:p.description,ingredients:p.ingredients,image:safeImage(p.image_url),featured:p.featured,active:p.active});
+const mapCategory=c=>({id:c.id,name:c.name,image:safeImage(c.image_url),active:c.active!==false,sortOrder:Number(c.sort_order||0)});
 const mapOrder=o=>({id:o.id,createdAt:o.created_at,customer:{name:o.customer_name,phone:o.customer_phone,address:o.customer_address},note:o.note,fulfilment:o.fulfilment,items:o.items,subtotal:Number(o.subtotal),deliveryFee:Number(o.delivery_fee),deliveryFeePending:o.delivery_fee_pending,total:Number(o.total),status:o.status});
 async function refresh(asAdmin=false){
-  const [products,settings,orders]=await Promise.all([
+  const [products,categories,settings,orders]=await Promise.all([
     list("sweetpark_products","select=*&order=created_at.desc,id.asc"+(asAdmin?"":"&active=eq.true"),asAdmin),
+    list("sweetpark_categories","select=*&order=sort_order.asc,name.asc"+(asAdmin?"":"&active=eq.true"),asAdmin),
     rest("sweetpark_settings?select=delivery_fee,delivery_fee_set&id=eq.true",{auth:asAdmin}),
     asAdmin?list("sweetpark_orders","select=*&order=created_at.desc,id.asc",true):Promise.resolve([])
   ]);
-  if(!settings?.length)throw new Error("Store settings are missing. Contact Sweet Park.");
-  store={products:products.map(mapProduct),orders:orders.map(mapOrder),settings:{deliveryFee:Number(settings[0].delivery_fee),deliveryFeeSet:settings[0].delivery_fee_set,currency:"LKR"}};
+  if(!settings?.length)throw new Error("Store settings are missing. Contact SWEETPARK.");
+  store={products:products.map(mapProduct),categories:categories.map(mapCategory),orders:orders.map(mapOrder),settings:{deliveryFee:Number(settings[0].delivery_fee),deliveryFeeSet:settings[0].delivery_fee_set,currency:"LKR"}};
   return store;
 }
+
+const CUSTOMER_SESSION_KEY="sweetPark_customer_auth_v1";
+let customerSession=null;
+try{customerSession=JSON.parse(localStorage.getItem(CUSTOMER_SESSION_KEY)||"null");}catch{customerSession=null;}
+function normalizeCustomerPhone(value){
+  const raw=String(value||"").trim();
+  const digits=raw.replace(/\D/g,"");
+  let phone="";
+  if(raw.startsWith("+"))phone="+"+digits;
+  else if(digits.startsWith("0094"))phone="+"+digits.slice(2);
+  else if(digits.startsWith("94"))phone="+"+digits;
+  else if(digits.startsWith("0"))phone="+94"+digits.slice(1);
+  else if(digits.length===9&&digits.startsWith("7"))phone="+94"+digits;
+  else throw new Error("Enter a valid Sri Lankan mobile number, for example 0771234567.");
+  if(!/^\+[1-9]\d{7,14}$/.test(phone))throw new Error("Enter a valid mobile number with country code, for example +94771234567.");
+  return phone;
+}
+async function customerAuthRequest(path,{method="POST",body,accessToken}={}){
+  const headers={"apikey":PUBLIC_KEY};
+  if(body!==undefined)headers["Content-Type"]="application/json";
+  if(accessToken)headers.Authorization="Bearer "+accessToken;
+  let response;
+  try{
+    response=await fetch(SUPABASE_URL+"/auth/v1"+path,{
+      method,headers,body:body===undefined?undefined:JSON.stringify(body)
+    });
+  }catch{
+    throw new Error("Cannot connect to the authentication service. Check your internet connection.");
+  }
+  const raw=await response.text();let data=null;
+  try{data=raw?JSON.parse(raw):null;}catch{}
+  if(!response.ok){
+    const message=data?.msg||data?.message||data?.error_description||data?.error||"Authentication request failed.";
+    if(response.status===429)throw new Error("Too many attempts. Please wait before requesting another OTP.");
+    if(/invalid.*(otp|token)|otp.*invalid|token.*invalid/i.test(message))throw new Error("Incorrect or expired OTP. Please check the code and try again.");
+    if(/already registered|user already exists/i.test(message))throw new Error("This mobile number is already registered. Please log in instead.");
+    if(/invalid login credentials/i.test(message))throw new Error("Incorrect mobile number or password.");
+    throw new Error(message);
+  }
+  return data;
+}
+function customerStoreSession(data){
+  if(!data?.access_token||!data?.refresh_token)throw new Error("Authentication succeeded but no session was returned. Please try again.");
+  customerSession={
+    access_token:data.access_token,
+    refresh_token:data.refresh_token,
+    expires_at:Math.floor(Date.now()/1000)+Number(data.expires_in||3600),
+    user:data.user||null
+  };
+  try{localStorage.setItem(CUSTOMER_SESSION_KEY,JSON.stringify(customerSession));}catch{}
+  return customerSession;
+}
+function customerClearSession(){
+  customerSession=null;
+  try{localStorage.removeItem(CUSTOMER_SESSION_KEY);}catch{}
+}
+let customerRefreshInFlight=null;
+async function customerRefreshSession(){
+  if(!customerSession?.refresh_token)return null;
+  if(customerRefreshInFlight)return customerRefreshInFlight;
+  const previous=customerSession;
+  customerRefreshInFlight=(async()=>{
+    const data=await customerAuthRequest("/token?grant_type=refresh_token",{body:{refresh_token:previous.refresh_token}});
+    return customerSession===previous?customerStoreSession(data):customerSession;
+  })();
+  try{return await customerRefreshInFlight;}finally{customerRefreshInFlight=null;}
+}
+async function customerGetValidSession(){
+  if(!customerSession)return null;
+  if(Number(customerSession.expires_at||0)>Math.floor(Date.now()/1000)+60)return customerSession;
+  try{return await customerRefreshSession();}
+  catch{customerClearSession();return null;}
+}
+async function restoreCustomerSession(){
+  return await customerGetValidSession();
+}
+async function customerSignUp(phoneValue,password){
+  const phone=normalizeCustomerPhone(phoneValue);
+  if(String(password||"").length<8)throw new Error("Use a password with at least 8 characters.");
+
+  let data;
+  try{
+    data=await customerAuthRequest("/signup",{body:{phone,password,channel:"sms"}});
+  }catch(error){
+    // A previous attempt may already have created an unverified account.
+    // In that case request another signup OTP instead of leaving the customer stuck.
+    if(/already registered|user already exists/i.test(String(error?.message||""))){
+      try{
+        await customerAuthRequest("/resend",{body:{type:"sms",phone}});
+        return {phone,resent:true};
+      }catch(resendError){
+        throw new Error("This mobile number may already have an account. Try logging in, or use Forgot Password. "+String(resendError?.message||""));
+      }
+    }
+    throw error;
+  }
+
+  // Supabase's raw Auth REST /signup endpoint returns the User object itself
+  // when phone confirmation is required. It is not always wrapped in data.user.
+  const user=data?.user || (typeof data?.id==="string" ? data : null);
+  if(!user){
+    throw new Error(data?.msg||data?.message||"Supabase did not return a valid registration response. Please try again.");
+  }
+
+  // A session here means phone confirmation may be disabled. Do not silently
+  // bypass the required SMS verification step.
+  if(data?.access_token || data?.refresh_token){
+    customerClearSession();
+    throw new Error("Phone confirmation appears to be disabled in Supabase. Enable Phone Confirmations and disable automatic phone confirmation.");
+  }
+
+  return {phone};
+}
+async function customerVerifyOtp(phoneValue,otp){
+  const phone=normalizeCustomerPhone(phoneValue);
+  const code=String(otp||"").replace(/\s/g,"");
+  if(!/^\d{6}$/.test(code))throw new Error("Enter the 6-digit OTP sent to your mobile.");
+  return await customerAuthRequest("/verify",{body:{phone,token:code,type:"sms"}});
+}
+async function customerResendSignupOtp(phoneValue){
+  const phone=normalizeCustomerPhone(phoneValue);
+  return await customerAuthRequest("/resend",{body:{type:"sms",phone}});
+}
+async function customerSendRecoveryOtp(phoneValue){
+  const phone=normalizeCustomerPhone(phoneValue);
+  return await customerAuthRequest("/otp",{body:{phone,create_user:false}});
+}
+async function customerLogin(phoneValue,password){
+  const phone=normalizeCustomerPhone(phoneValue);
+  const data=await customerAuthRequest("/token?grant_type=password",{body:{phone,password}});
+  customerStoreSession(data);
+  return customerSession;
+}
+async function customerSetPassword(password,session){
+  if(String(password||"").length<8)throw new Error("Use a password with at least 8 characters.");
+  const active=session||await customerGetValidSession();
+  if(!active?.access_token)throw new Error("Your verification session has expired. Please request a new OTP.");
+  await customerAuthRequest("/user",{method:"PUT",body:{password},accessToken:active.access_token});
+  if(session)customerStoreSession(session);
+  return true;
+}
+async function customerLogout(){
+  const active=await customerGetValidSession();
+  try{if(active?.access_token)await customerAuthRequest("/logout",{accessToken:active.access_token});}
+  finally{customerClearSession();}
+}
+function customerLoginAfterVerification(data){return customerStoreSession(data);}
+function getCustomerSession(){return customerSession;}
+function getCustomerPhone(){return customerSession?.user?.phone||"";}
+async function customerAccess(expectedId){
+  const active=await customerGetValidSession();
+  if(!active?.access_token||!active?.user?.id||active.user.id!==expectedId)throw new Error("Your session has changed. Please log in again.");
+  return active.access_token;
+}
+async function loadCustomerCart(userId){
+  const accessToken=await customerAccess(userId);
+  const rows=await rest("sweetpark_customer_bags?select=items&user_id=eq."+encodeURIComponent(userId),{accessToken});
+  if(!Array.isArray(rows))throw new Error("Unexpected shopping bag response.");
+  return cleanCart(rows[0]?.items||[]);
+}
+async function saveCustomerCart(userId,items){
+  const accessToken=await customerAccess(userId);
+  await rest("sweetpark_customer_bags?on_conflict=user_id",{method:"POST",accessToken,prefer:"resolution=merge-duplicates,return=minimal",body:{user_id:userId,items:cleanCart(items)}});
+}
+async function getMyOrders(userId){
+  const accessToken=await customerAccess(userId),all=[];
+  for(let offset=0;;offset+=500){
+    const rows=await rest("rpc/sweetpark_my_orders?limit=500&offset="+offset,{method:"POST",accessToken,body:{}});
+    if(!Array.isArray(rows))throw new Error("Unexpected order history response.");
+    all.push(...rows);if(rows.length<500)return all;
+  }
+}
+
 async function signIn(email,password){
   const result=await request("/auth/v1/token?grant_type=password",{method:"POST",body:{email,password}});
   if(!result?.access_token)throw new Error("Sign-in failed.");
   token=result.access_token;adminEmail=email;
-  try{admin=await rest("rpc/sweetpark_is_admin",{method:"POST",body:{},auth:true});if(admin!==true)throw new Error("This account does not have Sweet Park admin permission.");}
+  try{admin=await rest("rpc/sweetpark_is_admin",{method:"POST",body:{},auth:true});if(admin!==true)throw new Error("This account does not have SWEETPARK admin permission.");}
   catch(e){token="";adminEmail="";admin=false;throw e;}
 }
 async function signOut(){try{if(token)await request("/auth/v1/logout",{method:"POST",auth:true});}finally{token="";adminEmail="";admin=false;store=emptyStore();}}
@@ -313,7 +530,7 @@ async function saveProduct(p,editing){needAdmin();const row={name:p.name,price:p
 async function deleteProduct(id){needAdmin();return rest("sweetpark_products?id=eq."+encodeURIComponent(id),{method:"DELETE",auth:true,prefer:"return=representation"});}
 async function saveSettings(s){needAdmin();return rest("sweetpark_settings?id=eq.true",{method:"PATCH",auth:true,body:{delivery_fee:s.deliveryFee,delivery_fee_set:s.deliveryFeeSet},prefer:"return=representation"});}
 async function updateOrder(id,status){needAdmin();return rest("sweetpark_orders?id=eq."+encodeURIComponent(id),{method:"PATCH",auth:true,body:{status},prefer:"return=representation"});}
-async function placeOrder(order){return rest("rpc/sweetpark_place_order",{method:"POST",body:{p_id:order.id,p_name:order.customer.name,p_phone:order.customer.phone,p_address:order.customer.address,p_note:order.note,p_fulfilment:order.fulfilment,p_items:order.items.map(({id,qty})=>({id,qty}))}});}
+async function placeOrder(order,userId=null){const accessToken=userId?await customerAccess(userId):undefined;return rest("rpc/sweetpark_place_order",{method:"POST",accessToken,body:{p_id:order.id,p_name:order.customer.name,p_phone:order.customer.phone,p_address:order.customer.address,p_note:order.note,p_fulfilment:order.fulfilment,p_items:order.items.map(({id,qty})=>({id,qty}))}});}
 async function trackOrder(id,phone){return rest("rpc/sweetpark_track_order",{method:"POST",body:{p_id:id,p_phone:phone}});}
 async function getHomepageContent(){return rest("rpc/sweetpark_get_homepage_content",{method:"POST",body:{}});}
 async function changePassword(current,next){needAdmin();await signIn(adminEmail,current);await request("/auth/v1/user",{method:"PUT",body:{password:next},auth:true});}
@@ -370,7 +587,7 @@ async function uploadImage(dataUrl,filename="product.jpg"){
     document.body.classList.remove("modal-open");
   };
 
-window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,compressImage,observeReveals,openModal,closeModal,refresh,signIn,signOut,saveProduct,deleteProduct,saveSettings,updateOrder,placeOrder,trackOrder,getHomepageContent,changePassword,uploadImage};
+window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,compressImage,observeReveals,openModal,closeModal,refresh,signIn,signOut,saveProduct,deleteProduct,saveSettings,updateOrder,placeOrder,trackOrder,getHomepageContent,changePassword,uploadImage,normalizeCustomerPhone,customerSignUp,customerVerifyOtp,customerResendSignupOtp,customerSendRecoveryOtp,customerLogin,customerLoginAfterVerification,customerSetPassword,customerLogout,restoreCustomerSession,getCustomerSession,getCustomerPhone,loadCustomerCart,saveCustomerCart,getMyOrders};
 })();
 
 </script>
@@ -379,9 +596,48 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
 (() => {
   "use strict";
   const SP=window.SweetPark, $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-  let store=SP.readStore(),cart=SP.readCart(),category="all",fulfilment="delivery",loaded=false,busy=false,loading=false,retryId="",retrySignature="",lastTrackedOrder=null,trackingBusy=false;
+  // Keep brand formatting consistent for all homepage text loaded from Supabase.
+  const brandText=value=>String(value??"").replace(/\bSWEET\s+PARK\b/gi,"SWEETPARK");
+  let store=SP.readStore(),cart=[],category="all",fulfilment="delivery",loaded=false,busy=false,loading=false,retryId="",retrySignature="",lastTrackedOrder=null,trackingBusy=false;
+  let cartOwner=undefined,cartReady=false,cartSyncing=false,cartSaving=false,cartError="",cartSyncPromise=null,checkoutOwner=undefined;
+  let ordersEpoch=0,ordersLoadingEpoch=-1,ordersOwner=null,ordersLoginRequested=false;
+  const currentUserId=()=>SP.getCustomerSession()?.user?.id||null;
+  const cartMatches=()=>cartReady&&cartOwner===currentUserId()&&!cartSyncing;
+  const cartEditable=()=>cartMatches()&&!cartSaving&&!busy;
+  function redrawCart(){updateCartCount();if(!$("#cartDrawer").hidden)renderCart();}
+  async function syncAccountCart(force=false){
+    if(cartSyncPromise){await cartSyncPromise;if(cartMatches()&&!force)return true;}
+    if(cartSaving||busy)return cartMatches();
+    cartSyncing=true;cartError="";if(cartOwner!==currentUserId()){cart=[];cartReady=false;}
+    redrawCart();
+    cartSyncPromise=(async()=>{
+      try{
+        const session=await SP.restoreCustomerSession(),owner=session?.user?.id||null;
+        if(owner!==cartOwner){cart=[];cartReady=false;cartOwner=owner;retryId="";retrySignature="";}
+        if(!cartReady||force)cart=owner?await SP.loadCustomerCart(owner):SP.readCart();
+        if(owner!==currentUserId()){cart=[];cartReady=false;return false;}
+        cartReady=true;return true;
+      }catch(err){cartReady=false;cart=[];cartError=err.message||"Could not load your shopping bag.";return false;}
+      finally{cartSyncing=false;cartSyncPromise=null;redrawCart();}
+    })();
+    return await cartSyncPromise;
+  }
+  async function commitCart(next){
+    if(!cartEditable()){SP.toast("Please wait for your shopping bag to finish syncing.");return false;}
+    const owner=cartOwner;cartSaving=true;
+    try{
+      if(owner)await SP.saveCustomerCart(owner,next);else SP.writeCart(next);
+      if(owner!==currentUserId())return false;
+      cart=next;retryId="";retrySignature="";return true;
+    }catch(err){SP.toast(err.message||"Could not save your shopping bag. Please try again.");return false;}
+    finally{cartSaving=false;redrawCart();}
+  }
+  async function afterCustomerAuth(){
+    // Account-owned data never falls back to a browser-wide bag.
+    await syncAccountCart();if(ordersLoginRequested){ordersLoginRequested=false;await showMyOrders();}else await showCustomerAccount();
+  }
 
-  const DEFAULT_HOMEPAGE_CONTENT = {"topline":"A LITTLE JOY IN EVERY BITE ✦ MADE WITH CARE AT SWEET PARK","brandTagline":"A little joy in every bite","navigation":{"home":"Home","story":"Our story","collection":"Collection","contact":"Contact","myOrders":"My Orders","bag":"Bag"},"introKicker":"A little joy in every bite","introTagline":"MADE WITH CARE · SHARED WITH LOVE","heroSlides":[{"eyebrow":"WELCOME TO SWEET PARK","title":"A taste of","highlight":"something special.","description":"Discover lovely treats and thoughtful creations for everyday moments, little celebrations and everything worth sharing.","primaryLabel":"EXPLORE OUR COLLECTION","secondaryLabel":"DISCOVER OUR STORY","image":"https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=2200&q=85","bottomNote":"SCROLL TO DISCOVER","sideMark":"SWEET MOMENTS · EST. SWEET PARK"}],"story":{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85","eyebrow":"A LITTLE ABOUT US","title":"Made for moments","highlight":"that matter.","paragraph1":"At Sweet Park, we believe a thoughtful treat can turn an ordinary moment into a lovely memory. Explore our growing collection and find something made for you.","paragraph2":"Every product can have its own photo, description and ingredient details, so you can choose with confidence.","signatureLead":"With love,","signatureName":"Sweet Park"},"collection":{"eyebrow":"THE SWEET PARK COLLECTION","title":"From our collection","description":"Find your next favourite. Select a product to discover its details and ingredients."},"quote":{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85","eyebrow":"A MOMENT TO MAKE YOURS","title":"Good things are","highlight":"meant to be shared.","buttonLabel":"FIND YOUR FAVOURITE"},"promises":[{"icon":"✧","title":"Made with care","description":"Thoughtful details in every order"},{"icon":"◇","title":"Easy ordering","description":"Choose delivery or takeaway"},{"icon":"♡","title":"Cash on delivery","description":"Pay when you receive your order"}],"footer":{"tagline":"A little joy in every bite","description":"A lovely place to discover something special. Thank you for visiting Sweet Park.","contact":"Contact details will be added here.","bottomLine":"MADE WITH CARE.","exploreHeading":"EXPLORE","ordersHeading":"ORDERS","contactHeading":"CONTACT","deliveryLine":"Delivery · Takeaway","paymentLine":"Cash on delivery","copyrightSuffix":"SWEET PARK. ALL RIGHTS RESERVED."}};
+  const DEFAULT_HOMEPAGE_CONTENT = {"topline":"A LITTLE JOY IN EVERY BITE ✦ MADE WITH CARE AT SWEETPARK","brandTagline":"A little joy in every bite","navigation":{"home":"Home","story":"Our story","collection":"Collection","contact":"Contact","myOrders":"My Orders","bag":"Bag"},"introKicker":"A little joy in every bite","introTagline":"MADE WITH CARE · SHARED WITH LOVE","heroSlides":[{"eyebrow":"WELCOME TO SWEETPARK","title":"A taste of","highlight":"something special.","description":"Discover lovely treats and thoughtful creations for everyday moments, little celebrations and everything worth sharing.","primaryLabel":"EXPLORE OUR COLLECTION","secondaryLabel":"DISCOVER OUR STORY","image":"https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=2200&q=85","bottomNote":"SCROLL TO DISCOVER","sideMark":"SWEET MOMENTS · EST. SWEETPARK"}],"story":{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85","eyebrow":"A LITTLE ABOUT US","title":"Made for moments","highlight":"that matter.","paragraph1":"At SWEETPARK, we believe a thoughtful treat can turn an ordinary moment into a lovely memory. Explore our growing collection and find something made for you.","paragraph2":"Every product can have its own photo, description and ingredient details, so you can choose with confidence.","signatureLead":"With love,","signatureName":"SWEETPARK"},"collection":{"eyebrow":"THE SWEETPARK COLLECTION","title":"From our collection","description":"Find your next favourite. Select a product to discover its details and ingredients."},"quote":{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85","eyebrow":"A MOMENT TO MAKE YOURS","title":"Good things are","highlight":"meant to be shared.","buttonLabel":"FIND YOUR FAVOURITE"},"promises":[{"icon":"✧","title":"Made with care","description":"Thoughtful details in every order"},{"icon":"◇","title":"Easy ordering","description":"Choose delivery or takeaway"},{"icon":"♡","title":"Cash on delivery","description":"Pay when you receive your order"}],"footer":{"tagline":"A little joy in every bite","description":"A lovely place to discover something special. Thank you for visiting SWEETPARK.","contact":"Contact details will be added here.","bottomLine":"MADE WITH CARE.","exploreHeading":"EXPLORE","ordersHeading":"ORDERS","contactHeading":"CONTACT","deliveryLine":"Delivery · Takeaway","paymentLine":"Cash on delivery","copyrightSuffix":"SWEETPARK. ALL RIGHTS RESERVED."}};
   let homepageContent = JSON.parse(JSON.stringify(DEFAULT_HOMEPAGE_CONTENT));
   let currentHeroSlide = 0, heroSliderTimer = null;
   const cloneContent = value => JSON.parse(JSON.stringify(value));
@@ -396,7 +652,7 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     return out;
   }
   function valueAtPath(root,path){return String(path||"").split(".").reduce((v,k)=>v==null?undefined:v[k],root);}
-  function setPlain(key,value){document.querySelectorAll('[data-sp-edit-key="'+key+'"]').forEach(el=>el.textContent=String(value??""));}
+  function setPlain(key,value){document.querySelectorAll('[data-sp-edit-key="'+key+'"]').forEach(el=>el.textContent=brandText(value));}
   function setHeading(baseKey,title,highlight){setPlain(baseKey+".title",title);setPlain(baseKey+".highlight",highlight);}
   function setEditMeta(el,key,type,label){if(!el)return;el.dataset.spEditKey=key;if(type)el.dataset.spEditType=type;if(label)el.dataset.spEditLabel=label;}
   function renderHeroSlide(index){
@@ -415,7 +671,7 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
       [".hero-bottom-note b","bottomNote","Hero bottom note"],
       [".hero-side-mark","sideMark","Hero side label"]
     ];
-    for(const [selector,field,label] of map){const el=$(selector);if(el){el.textContent=String(slide[field]??"");setEditMeta(el,"heroSlides."+currentHeroSlide+"."+field,"text",label);}}
+    for(const [selector,field,label] of map){const el=$(selector);if(el){el.textContent=brandText(slide[field]??"");setEditMeta(el,"heroSlides."+currentHeroSlide+"."+field,"text",label);}}
     const controls=$("#heroSliderControls"),dots=$("#heroSlideDots");
     if(controls&&dots){controls.hidden=slides.length<2;dots.innerHTML=slides.map((_,i)=>'<button type="button" data-hero-dot="'+i+'" class="'+(i===currentHeroSlide?'active':'')+'" aria-label="Show hero slide '+(i+1)+'"></button>').join("");}
   }
@@ -431,13 +687,13 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     const collection=homepageContent.collection||{};setPlain("collection.eyebrow",collection.eyebrow);setPlain("collection.title",collection.title);setPlain("collection.description",collection.description);
     const quote=homepageContent.quote||{};const quoteSection=$(".quote-banner");if(quoteSection){const url=SP.safeImage(quote.image);if(url)quoteSection.style.backgroundImage="url(\""+url+"\")";}
     setPlain("quote.eyebrow",quote.eyebrow);setHeading("quote",quote.title,quote.highlight);setPlain("quote.buttonLabel",quote.buttonLabel);
-    const promiseEls=$$(".promise-item");(homepageContent.promises||[]).forEach((p,i)=>{const root=promiseEls[i];if(!root)return;const icon=root.querySelector("span"),h=root.querySelector("h3"),d=root.querySelector("p");if(icon){icon.textContent=String(p.icon??"");setEditMeta(icon,"promises."+i+".icon","text","Promise "+(i+1)+" icon");}if(h){h.textContent=String(p.title??"");setEditMeta(h,"promises."+i+".title","text","Promise "+(i+1)+" heading");}if(d){d.textContent=String(p.description??"");setEditMeta(d,"promises."+i+".description","text","Promise "+(i+1)+" description");}});
+    const promiseEls=$$(".promise-item");(homepageContent.promises||[]).forEach((p,i)=>{const root=promiseEls[i];if(!root)return;const icon=root.querySelector("span"),h=root.querySelector("h3"),d=root.querySelector("p");if(icon){icon.textContent=brandText(p.icon??"");setEditMeta(icon,"promises."+i+".icon","text","Promise "+(i+1)+" icon");}if(h){h.textContent=brandText(p.title??"");setEditMeta(h,"promises."+i+".title","text","Promise "+(i+1)+" heading");}if(d){d.textContent=brandText(p.description??"");setEditMeta(d,"promises."+i+".description","text","Promise "+(i+1)+" description");}});
     const footer=homepageContent.footer||{};setPlain("footer.tagline",footer.tagline);setPlain("footer.description",footer.description);setPlain("footer.contact",footer.contact);setPlain("footer.bottomLine",footer.bottomLine);setPlain("footer.exploreHeading",footer.exploreHeading);setPlain("footer.ordersHeading",footer.ordersHeading);setPlain("footer.contactHeading",footer.contactHeading);setPlain("footer.deliveryLine",footer.deliveryLine);setPlain("footer.paymentLine",footer.paymentLine);setPlain("footer.copyrightSuffix",footer.copyrightSuffix);
     renderHeroSlide(currentHeroSlide);
   }
   async function loadPublishedHomepage(){
     try{const content=await SP.getHomepageContent();if(content&&typeof content==="object"&&!Array.isArray(content))renderHomepageContent(content);}
-    catch(err){console.info("Sweet Park homepage content is using its built-in defaults until the visual editor migration is installed.");}
+    catch(err){console.info("SWEETPARK homepage content is using its built-in defaults until the visual editor migration is installed.");}
   }
   function nextHeroSlide(delta){
     const slides=homepageContent.heroSlides||[];
@@ -445,10 +701,7 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     renderHeroSlide((currentHeroSlide+delta+slides.length)%slides.length);
   }
 
-  const MY_ORDERS_KEY="sweetPark_my_order_refs_v1";
-  const savedOrderIds=()=>{try{const a=JSON.parse(localStorage.getItem(MY_ORDERS_KEY)||"[]");return Array.isArray(a)?a.filter(x=>typeof x==="string").slice(0,20):[];}catch{return [];}};
-  function rememberOrder(id){const ids=[id,...savedOrderIds().filter(x=>x!==id)].slice(0,20);try{localStorage.setItem(MY_ORDERS_KEY,JSON.stringify(ids));}catch{}}
-  const imageMarkup=p=>p.image?`<img src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}" loading="lazy">`:`<div class="product-placeholder">SWEET PARK</div>`;
+  const imageMarkup=p=>p.image?`<img src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}" loading="lazy">`:`<div class="product-placeholder">SWEETPARK</div>`;
   const showIntro=()=>{
     const screen=$("#introScreen");if(!screen)return;
     const done=()=>screen.classList.add("hide");
@@ -456,8 +709,10 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     $("#skipIntro").addEventListener("click",()=>{clearTimeout(timer);done();});
   };
   function renderCategories(){
-    const categories=[...new Set(store.products.map(p=>p.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
-    $("#categoryList").innerHTML=[{value:"all",label:"All"},...categories.map(c=>({value:c,label:c}))].map(c=>`<button class="category-chip ${category===c.value?"active":""}" type="button" data-category="${SP.esc(c.value)}">${SP.esc(c.label)}</button>`).join("");
+    const managed=(store.categories||[]).filter(c=>c.active!==false).map(c=>({value:c.name,label:c.name,image:c.image||""}));
+    const categories=managed.length?managed:[...new Set(store.products.map(p=>p.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(c=>({value:c,label:c,image:""}));
+    if(category!=="all"&&!categories.some(c=>c.value===category))category="all";
+    $("#categoryList").innerHTML=[{value:"all",label:"All",image:""},...categories].map(c=>`<button class="category-chip ${category===c.value?"active":""}" type="button" data-category="${SP.esc(c.value)}">${c.image?`<img class="category-chip-image" src="${SP.esc(c.image)}" alt="" loading="lazy">`:'<span class="category-chip-placeholder" aria-hidden="true">✦</span>'}<span>${SP.esc(c.label)}</span></button>`).join("");
   }
   function renderProducts(){
     if(!loaded)return;
@@ -465,12 +720,12 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     const items=store.products.filter(p=>(category==="all"||p.category===category)&&(!query||[p.name,p.category,p.description,p.ingredients].join(" ").toLowerCase().includes(query)));
     const grid=$("#productGrid");
     if(!items.length){
-      grid.innerHTML=`<div class="collection-empty"><span class="empty-ornament">✦</span><h3>${store.products.length?"No matching products":"Our collection is being prepared."}</h3><p>${store.products.length?"Try a different search or category.":"Please visit again soon. Sweet Park's products will appear here."}</p></div>`;
+      grid.innerHTML=`<div class="collection-empty"><span class="empty-ornament">✦</span><h3>${store.products.length?"No matching products":"Our collection is being prepared."}</h3><p>${store.products.length?"Try a different search or category.":"Please visit again soon. SWEETPARK's products will appear here."}</p></div>`;
     }else{
       grid.innerHTML=items.map((p,i)=>`<article class="product-card reveal ${i%3===1?"delay-1":i%3===2?"delay-2":""}" data-product-card="${SP.esc(p.id)}" data-sp-edit-key="product:${SP.esc(p.id)}" data-sp-edit-type="product" data-sp-edit-label="Edit product: ${SP.esc(p.name)}">
-        <div class="product-image-wrap">${imageMarkup(p)}${p.featured?'<span class="product-ribbon">Sweet Park favourite</span>':""}</div>
-        <div class="product-card-body"><div class="product-category">${SP.esc(p.category||"Sweet Park collection")}</div>
-          <h3>${SP.esc(p.name)}</h3><p class="product-description">${SP.esc(p.description||"Discover the details of this Sweet Park product.")}</p>
+        <div class="product-image-wrap">${imageMarkup(p)}${p.featured?'<span class="product-ribbon">SWEETPARK favourite</span>':""}</div>
+        <div class="product-card-body"><div class="product-category">${SP.esc(p.category||"SWEETPARK collection")}</div>
+          <h3>${SP.esc(p.name)}</h3><p class="product-description">${SP.esc(p.description||"Discover the details of this SWEETPARK product.")}</p>
           <div class="product-card-foot"><span class="product-price">${SP.money(p.price)}</span><button class="add-button" type="button" data-action="add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button></div>
           <button class="details-button" type="button" data-action="details" data-id="${SP.esc(p.id)}">VIEW PRODUCT DETAILS</button>
         </div></article>`).join("");
@@ -482,17 +737,20 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     const fee=fulfilment==="delivery"&&cart.length&&store.settings.deliveryFeeSet?Number(store.settings.deliveryFee||0):0;
     return {subtotal,fee,total:subtotal+fee};
   };
-  function updateCartCount(){$("#cartCount").textContent=cart.reduce((sum,x)=>sum+x.qty,0);}
-  function addToCart(id){
-    if(!loaded||!store.products.some(p=>p.id===id))return;
-    const item=cart.find(x=>x.id===id);if(item){if(item.qty>=99){SP.toast("Maximum 99 of each product.");return;}item.qty++;}else if(cart.length<50)cart.push({id,qty:1});else{SP.toast("Maximum 50 different products.");return;}
-    SP.writeCart(cart);updateCartCount();SP.toast("Added to your shopping bag.");
+  function updateCartCount(){const n=cartMatches()?cart.reduce((sum,x)=>sum+x.qty,0):0;$("#cartCount").textContent=n;$("#detailCartCount").textContent=n;}
+  async function addToCart(id){
+    if(!loaded||!store.products.some(p=>p.id===id))return false;
+    if(!cartEditable()){SP.toast(cartError||"Please wait for your shopping bag to load.");return false;}
+    const next=cart.map(x=>({...x})),item=next.find(x=>x.id===id);
+    if(item){if(item.qty>=99){SP.toast("Maximum 99 of each product.");return false;}item.qty++;}
+    else if(next.length<50)next.push({id,qty:1});else{SP.toast("Maximum 50 different products.");return false;}
+    if(await commitCart(next)){SP.toast("Added to your shopping bag.");return true;}return false;
   }
   function openCart(){
-    cart=SP.readCart().filter(item=>store.products.some(p=>p.id===item.id));
     renderCart();
     $("#drawerBackdrop").hidden=false;$("#cartDrawer").hidden=false;
     $("#drawerBackdrop").classList.add("open");$("#cartDrawer").classList.add("open");$("#cartDrawer").setAttribute("aria-hidden","false");
+    if(!cartMatches()&&!cartSyncing)syncAccountCart();
   }
   function closeCart(){
     $("#drawerBackdrop").classList.remove("open");$("#cartDrawer").classList.remove("open");
@@ -501,9 +759,10 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
   }
   function renderCart(){
     const lines=$("#cartLines"),summary=$("#cartSummary");
+    if(!cartMatches()||!loaded){lines.innerHTML='<div class="collection-empty"><h3>'+SP.esc(cartError||"Loading your shopping bag…")+'</h3>'+(cartError?'<button class="gold-button" type="button" data-action="retry-bag">TRY AGAIN</button>':'')+'</div>';summary.innerHTML="";return;}
     if(!cart.length){lines.innerHTML='<div class="collection-empty"><span class="empty-ornament">◇</span><h3>Your bag is empty.</h3><p>Explore the collection and add something lovely.</p></div>';summary.innerHTML="";updateCartCount();return;}
     lines.innerHTML=cart.map(item=>{
-      const p=store.products.find(x=>x.id===item.id);if(!p)return "";
+      const p=store.products.find(x=>x.id===item.id);if(!p)return `<div class="cart-line"><div class="cart-line-placeholder">SP</div><div><h4>Unavailable product</h4><small>Remove this item to continue.</small></div><button class="remove-line" type="button" data-action="remove" data-id="${SP.esc(item.id)}">Remove</button></div>`;
       return `<div class="cart-line">${p.image?`<img src="${SP.esc(p.image)}" alt="">`:'<div class="cart-line-placeholder">SP</div>'}
         <div><h4>${SP.esc(p.name)}</h4><small>${SP.money(p.price)} each</small><div class="quantity-control"><button type="button" data-action="qty" data-id="${SP.esc(p.id)}" data-delta="-1">−</button><span>${item.qty}</span><button type="button" data-action="qty" data-id="${SP.esc(p.id)}" data-delta="1">+</button></div></div>
         <div style="text-align:right"><small>${SP.money(p.price*item.qty)}</small><br><button class="remove-line" type="button" data-action="remove" data-id="${SP.esc(p.id)}">Remove</button></div></div>`;
@@ -512,30 +771,32 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     summary.innerHTML=`<div class="summary-row"><span>Subtotal</span><strong>${SP.money(t.subtotal)}</strong></div><div class="summary-row"><span>Delivery fee (if selected)</span><strong>${feeText}</strong></div><div class="summary-row total"><span>Estimated total</span><strong>${SP.money(t.total)}${fulfilment==="delivery"&&!store.settings.deliveryFeeSet?" + delivery fee":""}</strong></div><p class="summary-note">Choose delivery or takeaway at checkout. Payment method: cash on delivery. The delivery fee can be set in store settings.</p><button class="gold-button full-width" type="button" data-action="checkout">CONTINUE TO CHECKOUT →</button>`;
     updateCartCount();
   }
-  function changeQty(id,delta){const item=cart.find(x=>x.id===id);if(!item)return;item.qty=Math.min(99,item.qty+delta);if(item.qty<1)cart=cart.filter(x=>x.id!==id);SP.writeCart(cart);renderCart();}
+  async function changeQty(id,delta){if(!cartEditable())return;let next=cart.map(x=>({...x}));const item=next.find(x=>x.id===id);if(!item)return;item.qty=Math.min(99,item.qty+delta);if(item.qty<1)next=next.filter(x=>x.id!==id);await commitCart(next);}
   function hideFullPages(){["productPage","checkoutPage","myOrdersPage"].forEach(id=>{const el=$("#"+id);if(el)el.hidden=true;});document.body.classList.remove("fullpage-open");}
   function showFullPage(id){hideFullPages();$("#"+id).hidden=false;document.body.classList.add("fullpage-open");$("#"+id).scrollTop=0;window.scrollTo(0,0);}
   function showDetails(id){
     const p=store.products.find(x=>x.id===id);if(!p)return;
     $("#detailCartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
-    $("#productPageBody").innerHTML=`<div class="full-product"><div>${p.image?`<img class="full-product-photo" src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}">`:'<div class="full-product-photo detail-photo-placeholder">SWEET PARK</div>'}</div><div class="full-product-copy"><div class="eyebrow">${SP.esc(p.category||"SWEET PARK COLLECTION")}</div><h1>${SP.esc(p.name)}</h1><div class="product-price">${SP.money(p.price)}</div><h3>Description</h3><p>${SP.esc(p.description||"Details will be added soon.")}</p><h3>Ingredients</h3><p>${SP.esc(p.ingredients||"Please contact Sweet Park for ingredient information.")}</p><div class="full-product-actions"><button class="outline-button" type="button" data-action="detail-add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button><button class="gold-button" type="button" data-action="detail-order" data-id="${SP.esc(p.id)}">ORDER NOW →</button></div></div></div>`;
+    $("#productPageBody").innerHTML=`<div class="full-product"><div>${p.image?`<img class="full-product-photo" src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}">`:'<div class="full-product-photo detail-photo-placeholder">SWEETPARK</div>'}</div><div class="full-product-copy"><div class="eyebrow">${SP.esc(p.category||"SWEETPARK COLLECTION")}</div><h1>${SP.esc(p.name)}</h1><div class="product-price">${SP.money(p.price)}</div><h3>Description</h3><p>${SP.esc(p.description||"Details will be added soon.")}</p><h3>Ingredients</h3><p>${SP.esc(p.ingredients||"Please contact SWEETPARK for ingredient information.")}</p><div class="full-product-actions"><button class="outline-button" type="button" data-action="detail-add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button><button class="gold-button" type="button" data-action="detail-order" data-id="${SP.esc(p.id)}">ORDER NOW →</button></div></div></div>`;
     showFullPage("productPage");
   }
   function showCheckout(){
     closeCart();
-    if(!loaded){SP.toast("Please wait for the store to connect.");return;}
+    if(!loaded||!cartEditable()){SP.toast("Please wait for your shopping bag to sync.");return;}
+    if(cart.some(item=>!store.products.some(p=>p.id===item.id))){SP.toast("Please remove unavailable items from your shopping bag.");openCart();return;}
+    checkoutOwner=cartOwner;
     if(!cart.length){SP.toast("Your shopping bag is empty.");return;}
     fulfilment="delivery";
     const t=getTotals();
     const lines=cart.map(item=>{const p=store.products.find(x=>x.id===item.id);return p?`<div class="checkout-order-line"><span>${SP.esc(p.name)} × ${item.qty}</span><strong>${SP.money(p.price*item.qty)}</strong></div>`:"";}).join("");
-    $("#checkoutPageBody").innerHTML=`<div class="checkout-heading"><div class="eyebrow">ONE LAST STEP</div><h1>Complete your order.</h1><p>Review your selection, choose delivery or takeaway, and place your Sweet Park order.</p></div><section class="checkout-card"><h2>Your order</h2><div class="checkout-order-lines">${lines}</div><div class="summary-row"><span>Subtotal</span><strong>${SP.money(t.subtotal)}</strong></div><div class="summary-row"><span>Delivery fee</span><strong id="checkoutFee">${store.settings.deliveryFeeSet?SP.money(t.fee):"To be confirmed by Sweet Park"}</strong></div><div class="summary-row total"><span>Estimated total</span><strong id="checkoutTotal">${SP.money(t.total)}${store.settings.deliveryFeeSet?"":" + delivery fee"}</strong></div></section><form id="checkoutForm" class="checkout-card"><h2>Delivery or takeaway</h2>
+    $("#checkoutPageBody").innerHTML=`<div class="checkout-heading"><div class="eyebrow">ONE LAST STEP</div><h1>Complete your order.</h1><p>Review your selection, choose delivery or takeaway, and place your SWEETPARK order.</p></div><section class="checkout-card"><h2>Your order</h2><div class="checkout-order-lines">${lines}</div><div class="summary-row"><span>Subtotal</span><strong>${SP.money(t.subtotal)}</strong></div><div class="summary-row"><span>Delivery fee</span><strong id="checkoutFee">${store.settings.deliveryFeeSet?SP.money(t.fee):"To be confirmed by SWEETPARK"}</strong></div><div class="summary-row total"><span>Estimated total</span><strong id="checkoutTotal">${SP.money(t.total)}${store.settings.deliveryFeeSet?"":" + delivery fee"}</strong></div></section><form id="checkoutForm" class="checkout-card"><h2>Delivery or takeaway</h2>
       <div class="form-field"><label>How would you like to receive your order?</label><div class="choice-row"><button type="button" class="choice-card active" data-fulfilment="delivery"><strong>Delivery</strong><small>Delivered to your address</small></button><button type="button" class="choice-card" data-fulfilment="takeaway"><strong>Takeaway</strong><small>Collect your order</small></button></div></div>
-      <div class="form-grid"><div class="form-field"><label for="buyerName">Your name *</label><input id="buyerName" name="name" required autocomplete="name" placeholder="Full name" maxlength="100"></div><div class="form-field"><label for="buyerPhone">Phone number *</label><input id="buyerPhone" name="phone" required type="tel" autocomplete="tel" placeholder="07X XXX XXXX" maxlength="30"></div>
+      <div class="form-grid"><div class="form-field"><label for="buyerName">Your name *</label><input id="buyerName" name="name" required autocomplete="name" placeholder="Full name" maxlength="100"></div><div class="form-field"><label for="buyerPhone">Phone number *</label><input id="buyerPhone" name="phone" required type="tel" autocomplete="tel" placeholder="07X XXX XXXX" maxlength="30" value="${SP.esc(SP.getCustomerPhone())}" ${checkoutOwner?"readonly":""}></div>
       <div class="form-field full" id="addressWrap"><label for="buyerAddress">Delivery address *</label><textarea id="buyerAddress" name="address" required maxlength="500" placeholder="House number, street, town and directions"></textarea></div>
       <div class="form-field full"><label for="buyerNote">Order note (optional)</label><textarea id="buyerNote" name="note" maxlength="1000" placeholder="Any special instructions?"></textarea></div></div>
       <div class="form-field"><label>Payment method</label><div class="choice-card active"><strong>Cash on delivery</strong><small>Pay in cash when you receive your order.</small></div></div>
-      <div class="admin-notice" style="margin:12px 0">Your order will be sent to Sweet Park after you select “Place order”.</div>
-      <button class="gold-button full-width" type="submit">PLACE ORDER · CASH ON DELIVERY</button><p class="modal-help">Your order status can be checked later under My Orders using your order reference and phone number.</p>
+      <div class="admin-notice" style="margin:12px 0">Your order will be sent to SWEETPARK after you select “Place order”.</div>
+      <button class="gold-button full-width" type="submit">PLACE ORDER · CASH ON DELIVERY</button><p class="modal-help">${checkoutOwner?"Your order will automatically appear in My Orders.":"To track this guest order later, keep its order reference and checkout phone number."}</p>
     </form>`;
     showFullPage("checkoutPage");
     updateCheckoutFulfilment();
@@ -543,44 +804,216 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
   function updateCheckoutFulfilment(){
     $$(".choice-card[data-fulfilment]").forEach(b=>b.classList.toggle("active",b.dataset.fulfilment===fulfilment));
     const wrap=$("#addressWrap"),input=$("#buyerAddress");if(wrap){wrap.hidden=fulfilment!=="delivery";input.required=fulfilment==="delivery";}
-    const t=getTotals();if($("#checkoutFee"))$("#checkoutFee").textContent=fulfilment==="takeaway"?"LKR 0":store.settings.deliveryFeeSet?SP.money(t.fee):"To be confirmed by Sweet Park";
+    const t=getTotals();if($("#checkoutFee"))$("#checkoutFee").textContent=fulfilment==="takeaway"?"LKR 0":store.settings.deliveryFeeSet?SP.money(t.fee):"To be confirmed by SWEETPARK";
     if($("#checkoutTotal"))$("#checkoutTotal").textContent=SP.money(t.total)+(fulfilment==="delivery"&&!store.settings.deliveryFeeSet?" + delivery fee":"");
   }
   async function placeOrder(form){
-    if(busy||!loaded)return;
+    if(busy||!loaded||!cartEditable())return;
+    if(checkoutOwner!==cartOwner){SP.toast("Your account has changed. Please reopen checkout.");showCheckout();return;}
+    const orderOwner=checkoutOwner;
     const data=new FormData(form),items=cart.map(item=>{const p=store.products.find(x=>x.id===item.id);return p?{id:p.id,qty:item.qty}:null;}).filter(Boolean);
     if(items.length!==cart.length||!items.length){SP.toast("Please review your shopping bag.");return;}
     const order={customer:{name:String(data.get("name")).trim(),phone:String(data.get("phone")).trim(),address:fulfilment==="delivery"?String(data.get("address")).trim():""},note:String(data.get("note")||"").trim(),fulfilment,items};
-    const signature=JSON.stringify(order);
+    const signature=JSON.stringify([orderOwner,order]);
     if(signature!==retrySignature||!retryId){retrySignature=signature;retryId=SP.makeId();}
     order.id=retryId;
     const submit=form.querySelector('button[type="submit"]');
     busy=true;submit.disabled=true;submit.textContent="SENDING ORDER…";
     try{
-      const result=await SP.placeOrder(order);
+      const result=await SP.placeOrder(order,orderOwner);
       if(!result?.id||typeof result.total!=="number")throw new Error("Order confirmation was not received. Please retry.");
-      rememberOrder(result.id);lastTrackedOrder={id:result.id,phone:order.customer.phone};
-      retryId="";retrySignature="";cart=[];SP.writeCart(cart);updateCartCount();closeCart();hideFullPages();
+      if(!orderOwner){lastTrackedOrder={id:result.id,phone:order.customer.phone};}
+      retryId="";retrySignature="";cart=[];if(!orderOwner)SP.writeCart(cart);updateCartCount();closeCart();hideFullPages();
       SP.openModal("Thank you for your order",`<div class="success-panel"><div class="success-icon">✓</div><h2>Order received.</h2><p>Thank you, ${SP.esc(order.customer.name)}. Your order reference is:</p><div class="product-price">${SP.esc(result.id)}</div><p>${order.fulfilment==="delivery"?"Delivery":"Takeaway"} · Cash on delivery<br>Order value: <strong>${SP.money(result.total)}${result.delivery_fee_pending?" + delivery fee to be confirmed":""}</strong></p><button class="gold-button full-width" type="button" data-action="view-my-order" data-id="${SP.esc(result.id)}">VIEW ORDER STATUS</button><button class="text-button" style="margin-top:18px" type="button" data-action="finish">CONTINUE SHOPPING</button></div>`);
     }catch(err){SP.toast(err.message||"Could not send order.");}
     finally{busy=false;submit.disabled=false;submit.textContent="PLACE ORDER · CASH ON DELIVERY";}
   }
-  function statusLabel(status){return status==="Confirmed"?"Confirming":status;}
-  function showMyOrders(prefillId=""){
-    closeCart();SP.closeModal();lastTrackedOrder=null;
-    const refs=savedOrderIds();
-    $("#myOrdersPageBody").innerHTML=`<div class="orders-heading"><div class="eyebrow">YOUR SWEET PARK ORDERS</div><h1>My Orders.</h1><p>Enter your order reference and the same phone number used at checkout to view the latest status.</p></div><section class="track-card"><h2>Track an order</h2><form id="trackOrderForm"><div class="form-field"><label for="trackOrderId">Order reference *</label><input id="trackOrderId" name="orderId" required autocomplete="off" placeholder="Paste your order ID" value="${SP.esc(prefillId)}"></div><div class="form-field"><label for="trackPhone">Phone number used at checkout *</label><input id="trackPhone" name="phone" required type="tel" autocomplete="tel" maxlength="30" placeholder="Enter your phone number"></div><button class="gold-button full-width" type="submit">CHECK ORDER STATUS →</button><p class="track-error" id="trackError" role="alert"></p></form></section><section class="track-card"><h2>Recent order references</h2><p class="modal-help">This list is saved only in this browser. Keep your order reference somewhere safe as well.</p><div class="saved-order-list" id="savedOrderList">${refs.length?refs.map(id=>`<button class="saved-order-chip" type="button" data-use-order="${SP.esc(id)}">${SP.esc(id.slice(0,8).toUpperCase())} · USE</button>`).join(""):'<span class="modal-help">No saved orders on this browser yet.</span>'}</div></section><div id="trackedOrderResult"></div>`;
-    showFullPage("myOrdersPage");
+
+  let pendingCustomerPhone="",pendingCustomerPurpose="",pendingRecoverySession=null;
+  function customerAuthError(id,message){const el=$("#"+id);if(el)el.textContent=message||"";}
+  function customerAuthBusy(form,busy,label){
+    const button=form?.querySelector('button[type="submit"]');
+    if(button){button.disabled=!!busy;if(busy){button.dataset.oldLabel=button.textContent;button.textContent=label||"PLEASE WAIT…";}else{button.textContent=button.dataset.oldLabel||button.textContent;}}
   }
-  function renderTrackedOrder(order){
+  function showCustomerLogin(error=""){
+    SP.openModal("Customer Login",`<div class="customer-auth">
+      <p class="customer-auth-intro">Sign in to your SWEETPARK account using your mobile number and password.</p>
+      <form id="customerLoginForm">
+        <div class="form-field"><label for="customerLoginPhone">Mobile number</label><input id="customerLoginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0771234567 or +94771234567" required maxlength="20"></div>
+        <div class="form-field"><label for="customerLoginPassword">Password</label><input id="customerLoginPassword" name="password" type="password" autocomplete="current-password" required maxlength="128"></div>
+        <p class="customer-auth-error" id="customerLoginError" role="alert">${SP.esc(error)}</p>
+        <button class="gold-button full-width" type="submit">LOG IN →</button>
+      </form>
+      <div class="customer-auth-actions"><button type="button" class="customer-auth-link" data-customer-action="register">CREATE ACCOUNT</button><button type="button" class="customer-auth-link" data-customer-action="forgot">FORGOT PASSWORD?</button></div>
+      <p class="modal-help">New to SWEETPARK? Register with your mobile number and verify it using the SMS OTP.</p>
+    </div>`);
+  }
+  async function showCustomerAccount(){
+    const session=await SP.restoreCustomerSession();
+    if(!session){showCustomerLogin();return;}
+    const phone=session.user?.phone||"Verified mobile number";
+    SP.openModal("My SWEETPARK Account",`<div class="customer-auth">
+      <div class="customer-account-card"><div class="eyebrow">SIGNED IN</div><strong>Welcome back.</strong><p>Your SWEETPARK account is connected to:</p><p class="customer-auth-phone">${SP.esc(phone)}</p></div>
+      <div class="customer-auth-actions"><button type="button" class="gold-button" data-customer-action="my-orders">MY ORDERS</button><button type="button" class="admin-secondary" data-customer-action="logout">LOG OUT</button></div>
+      <p class="modal-help" style="margin-top:14px">Your mobile number is your account identity. Keep access to this number to receive verification codes and recover your password.</p>
+    </div>`);
+  }
+  function showCustomerRegister(error=""){
+    SP.openModal("Create Your Account",`<div class="customer-auth">
+      <p class="customer-auth-intro">Register with your mobile number. We will send a one-time verification code before activating your account.</p>
+      <form id="customerRegisterForm">
+        <div class="form-field"><label for="customerRegisterPhone">Mobile number</label><input id="customerRegisterPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0771234567 or +94771234567" required maxlength="20"></div>
+        <div class="form-field"><label for="customerRegisterPassword">Create password</label><input id="customerRegisterPassword" name="password" type="password" autocomplete="new-password" minlength="8" required maxlength="128"></div>
+        <div class="form-field"><label for="customerRegisterConfirm">Confirm password</label><input id="customerRegisterConfirm" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required maxlength="128"></div>
+        <p class="customer-auth-error" id="customerRegisterError" role="alert">${SP.esc(error)}</p>
+        <button class="gold-button full-width" type="submit">SEND VERIFICATION OTP →</button>
+      </form>
+      <div class="customer-auth-actions"><button type="button" class="customer-auth-link" data-customer-action="login">ALREADY HAVE AN ACCOUNT? LOG IN</button></div>
+    </div>`);
+  }
+  function showCustomerOtp(purpose,phone,error=""){
+    pendingCustomerPurpose=purpose;pendingCustomerPhone=phone;
+    const isRecovery=purpose==="recovery";
+    SP.openModal(isRecovery?"Verify Password Reset":"Verify Your Mobile",`<div class="customer-auth">
+      <p class="customer-auth-intro">Enter the 6-digit code sent by SMS to <span class="customer-auth-phone">${SP.esc(phone)}</span>.</p>
+      <form id="customerOtpForm">
+        <div class="form-field"><label for="customerOtpCode">6-digit OTP</label><input class="customer-otp-input" id="customerOtpCode" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" placeholder="••••••" required></div>
+        <p class="customer-auth-error" id="customerOtpError" role="alert">${SP.esc(error)}</p>
+        <button class="gold-button full-width" type="submit">VERIFY OTP →</button>
+      </form>
+      <div class="customer-auth-actions"><button type="button" class="customer-auth-link" data-customer-action="resend-otp">RESEND OTP</button><button type="button" class="customer-auth-link" data-customer-action="login">CANCEL</button></div>
+      <p class="modal-help">If the code does not arrive, check your mobile number and try again after the resend waiting period.</p>
+    </div>`);
+  }
+  function showCustomerForgot(error=""){
+    SP.openModal("Forgot Password",`<div class="customer-auth">
+      <p class="customer-auth-intro">Enter the mobile number linked to your account. We will send an OTP to verify that you own the number.</p>
+      <form id="customerForgotForm">
+        <div class="form-field"><label for="customerForgotPhone">Registered mobile number</label><input id="customerForgotPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0771234567 or +94771234567" required maxlength="20"></div>
+        <p class="customer-auth-error" id="customerForgotError" role="alert">${SP.esc(error)}</p>
+        <button class="gold-button full-width" type="submit">SEND PASSWORD RESET OTP →</button>
+      </form>
+      <div class="customer-auth-actions"><button type="button" class="customer-auth-link" data-customer-action="login">BACK TO LOGIN</button></div>
+    </div>`);
+  }
+  function showCustomerNewPassword(error=""){
+    SP.openModal("Set New Password",`<div class="customer-auth">
+      <p class="customer-auth-success">Mobile number verified. Create a new password for your SWEETPARK account.</p>
+      <form id="customerNewPasswordForm">
+        <div class="form-field"><label for="customerNewPassword">New password</label><input id="customerNewPassword" name="password" type="password" autocomplete="new-password" minlength="8" required maxlength="128"></div>
+        <div class="form-field"><label for="customerNewPasswordConfirm">Confirm new password</label><input id="customerNewPasswordConfirm" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required maxlength="128"></div>
+        <p class="customer-auth-error" id="customerNewPasswordError" role="alert">${SP.esc(error)}</p>
+        <button class="gold-button full-width" type="submit">SAVE NEW PASSWORD →</button>
+      </form>
+    </div>`);
+  }
+  async function submitCustomerLogin(form){
+    const phone=form.elements.phone.value,password=form.elements.password.value;
+    customerAuthBusy(form,true,"LOGGING IN…");
+    try{await SP.customerLogin(phone,password);pendingCustomerPhone="";pendingCustomerPurpose="";SP.toast("You are now logged in.");await afterCustomerAuth();}
+    catch(err){customerAuthError("customerLoginError",err.message||"Could not log in.");}
+    finally{customerAuthBusy(form,false);}
+  }
+  async function submitCustomerRegister(form){
+    const phone=form.elements.phone.value,password=form.elements.password.value,confirmPassword=form.elements.confirmPassword.value;
+    if(password!==confirmPassword){customerAuthError("customerRegisterError","The passwords do not match.");return;}
+    customerAuthBusy(form,true,"SENDING OTP…");
+    try{
+      const result=await SP.customerSignUp(phone,password);
+      pendingCustomerPhone=result.phone;
+      showCustomerOtp("signup",result.phone);
+      SP.toast("Verification code sent to your mobile.");
+    }catch(err){customerAuthError("customerRegisterError",err.message||"Could not register.");}
+    finally{customerAuthBusy(form,false);}
+  }
+  async function submitCustomerOtp(form){
+    const code=form.elements.otp.value;
+    customerAuthBusy(form,true,"VERIFYING…");
+    try{
+      const verified=await SP.customerVerifyOtp(pendingCustomerPhone,code);
+      if(pendingCustomerPurpose==="recovery"){
+        pendingRecoverySession=verified;
+        showCustomerNewPassword();
+      }else{
+        // Registration only becomes a signed-in account after SMS verification.
+        await SP.customerLoginAfterVerification(verified);
+        pendingCustomerPhone="";pendingCustomerPurpose="";
+        SP.toast("Your mobile number is verified. Welcome to SWEETPARK!");
+        await afterCustomerAuth();
+      }
+    }catch(err){customerAuthError("customerOtpError",err.message||"OTP verification failed.");}
+    finally{customerAuthBusy(form,false);}
+  }
+  async function submitCustomerForgot(form){
+    customerAuthBusy(form,true,"SENDING OTP…");
+    try{
+      const phone=SP.normalizeCustomerPhone(form.elements.phone.value);
+      await SP.customerSendRecoveryOtp(phone);
+      showCustomerOtp("recovery",phone);
+      SP.toast("Password reset OTP sent.");
+    }catch(err){customerAuthError("customerForgotError",err.message||"Could not send reset OTP.");}
+    finally{customerAuthBusy(form,false);}
+  }
+  async function submitCustomerNewPassword(form){
+    const password=form.elements.password.value,confirmPassword=form.elements.confirmPassword.value;
+    if(password!==confirmPassword){customerAuthError("customerNewPasswordError","The passwords do not match.");return;}
+    customerAuthBusy(form,true,"SAVING PASSWORD…");
+    try{
+      await SP.customerSetPassword(password,pendingRecoverySession);
+      pendingRecoverySession=null;pendingCustomerPhone="";pendingCustomerPurpose="";
+      SP.toast("Your password has been updated.");
+      await afterCustomerAuth();
+    }catch(err){customerAuthError("customerNewPasswordError",err.message||"Could not update password.");}
+    finally{customerAuthBusy(form,false);}
+  }
+  async function resendCustomerOtp(){
+    if(!pendingCustomerPhone)return;
+    try{
+      if(pendingCustomerPurpose==="recovery")await SP.customerSendRecoveryOtp(pendingCustomerPhone);
+      else await SP.customerResendSignupOtp(pendingCustomerPhone);
+      SP.toast("A new OTP has been requested.");
+    }catch(err){const el=$("#customerOtpError");if(el)el.textContent=err.message||"Could not resend OTP.";}
+  }
+
+  function statusLabel(status){return status==="Confirmed"?"Confirming":status;}
+  async function showMyOrders(prefillId=""){
+    closeCart();SP.closeModal();lastTrackedOrder=null;
+    const epoch=++ordersEpoch;ordersOwner=null;
+    $("#myOrdersPageBody").innerHTML='<div class="orders-heading"><div class="eyebrow">YOUR SWEETPARK ORDERS</div><h1>My Orders.</h1><p>Loading your account…</p></div>';
+    showFullPage("myOrdersPage");
+    const session=await SP.restoreCustomerSession();
+    if(epoch!==ordersEpoch||$("#myOrdersPage").hidden)return;
+    if(session?.user?.id){
+      ordersOwner=session.user.id;
+      $("#myOrdersPageBody").innerHTML='<div class="orders-heading"><div class="eyebrow">YOUR SWEETPARK ORDERS</div><h1>My Orders.</h1><p>Your orders and their latest status, all in one place.</p><button class="outline-button" type="button" data-action="refresh-orders">REFRESH ORDERS</button></div><div id="accountOrdersResult" aria-live="polite"><div class="admin-empty">Loading your orders…</div></div>';
+      await refreshMyOrders(epoch);return;
+    }
+    $("#myOrdersPageBody").innerHTML=`<div class="orders-heading"><div class="eyebrow">YOUR SWEETPARK ORDERS</div><h1>My Orders.</h1><p>Log in to automatically see all your account orders.</p></div><section class="track-card"><h2>My account</h2><button class="gold-button full-width" type="button" data-action="login-for-orders">LOG IN TO VIEW MY ORDERS →</button></section><section class="track-card"><h2>Track a guest order</h2><p class="modal-help">Ordered without logging in? Use the reference and phone number from your receipt.</p><form id="trackOrderForm"><div class="form-field"><label for="trackOrderId">Order reference *</label><input id="trackOrderId" name="orderId" required autocomplete="off" placeholder="Paste your order ID" value="${SP.esc(prefillId)}"></div><div class="form-field"><label for="trackPhone">Phone number used at checkout *</label><input id="trackPhone" name="phone" required type="tel" autocomplete="tel" maxlength="30" placeholder="Enter your phone number"></div><button class="gold-button full-width" type="submit">CHECK ORDER STATUS →</button><p class="track-error" id="trackError" role="alert"></p></form></section><div id="trackedOrderResult"></div>`;
+  }
+  async function refreshMyOrders(epoch=ordersEpoch){
+    const owner=ordersOwner;
+    if(!owner||$("#myOrdersPage").hidden)return;
+    if(owner!==currentUserId()){await showMyOrders();return;}
+    if(ordersLoadingEpoch===epoch)return;ordersLoadingEpoch=epoch;
+    try{
+      const orders=await SP.getMyOrders(owner);
+      if(epoch!==ordersEpoch||owner!==currentUserId()||$("#myOrdersPage").hidden)return;
+      $("#accountOrdersResult").innerHTML=orders.length?orders.map(orderMarkup).join(""):'<section class="track-card"><h2>No orders yet.</h2><p class="modal-help">Your orders will appear here as soon as you place one.</p><button class="gold-button" type="button" data-action="close-fullpage">EXPLORE COLLECTION</button></section>';
+    }catch(err){
+      if(epoch!==ordersEpoch||$("#myOrdersPage").hidden)return;
+      if(owner!==currentUserId()){await showMyOrders();return;}
+      $("#accountOrdersResult").innerHTML='<section class="track-card"><h2>Could not load your orders.</h2><p class="track-error">'+SP.esc(err.message||"Please try again.")+'</p><button class="gold-button" type="button" data-action="refresh-orders">TRY AGAIN</button></section>';
+    }finally{if(ordersLoadingEpoch===epoch)ordersLoadingEpoch=-1;}
+  }
+  function orderMarkup(order){
     const statuses=["New","Confirmed","Preparing","Ready","Completed"],idx=statuses.indexOf(order.status),cancelled=order.status==="Cancelled";
     const progress=statuses.map((s,i)=>`<div class="order-progress-step ${!cancelled&&i<=idx?"done":""}">${statusLabel(s)}</div>`).join("");
     const items=Array.isArray(order.items)?order.items.map(i=>`${SP.esc(i.name||"Product")} × ${Number(i.qty||0)}`).join("<br>"):"";
-    $("#trackedOrderResult").innerHTML=`<section class="tracked-order"><div class="tracked-order-head"><div><div class="eyebrow">ORDER DETAILS</div><div class="tracked-order-id">${SP.esc(order.id)}</div></div><span class="tracked-status">${cancelled?"Cancelled":statusLabel(order.status)}</span></div>${cancelled?'<p class="track-error">This order has been cancelled. Please contact Sweet Park if you need help.</p>':`<div class="order-progress">${progress}</div>`}<div class="tracked-order-meta">Placed: ${new Date(order.created_at).toLocaleString()}<br>Fulfilment: ${SP.esc(order.fulfilment)} · Cash on delivery</div><div class="tracked-order-items">${items}</div><div class="summary-row"><span>Subtotal</span><strong>${SP.money(order.subtotal)}</strong></div><div class="summary-row"><span>Delivery fee</span><strong>${order.delivery_fee_pending?"To be confirmed":SP.money(order.delivery_fee)}</strong></div><div class="summary-row total"><span>Total</span><strong>${SP.money(order.total)}${order.delivery_fee_pending?" + delivery fee":""}</strong></div></section>`;
+    return `<section class="tracked-order"><div class="tracked-order-head"><div><div class="eyebrow">ORDER DETAILS</div><div class="tracked-order-id">${SP.esc(order.id)}</div></div><span class="tracked-status">${cancelled?"Cancelled":SP.esc(statusLabel(order.status))}</span></div>${cancelled?'<p class="track-error">This order has been cancelled. Please contact SWEETPARK if you need help.</p>':`<div class="order-progress">${progress}</div>`}<div class="tracked-order-meta">Placed: ${new Date(order.created_at).toLocaleString()}<br>Fulfilment: ${SP.esc(order.fulfilment)} · Cash on delivery</div><div class="tracked-order-items">${items}</div><div class="summary-row"><span>Subtotal</span><strong>${SP.money(order.subtotal)}</strong></div><div class="summary-row"><span>Delivery fee</span><strong>${order.delivery_fee_pending?"To be confirmed":SP.money(order.delivery_fee)}</strong></div><div class="summary-row total"><span>Total</span><strong>${SP.money(order.total)}${order.delivery_fee_pending?" + delivery fee":""}</strong></div></section>`;
   }
   async function checkOrder(id,phone){
     if(trackingBusy)return;trackingBusy=true;const error=$("#trackError"),result=$("#trackedOrderResult");if(error)error.textContent="";if(result)result.innerHTML='<div class="admin-empty">Checking your order…</div>';
-    try{const order=await SP.trackOrder(id.trim(),phone.trim());if(!order||!order.id)throw new Error("We could not find an order with that reference and phone number. Check both and try again.");lastTrackedOrder={id:id.trim(),phone:phone.trim()};renderTrackedOrder(order);}
+    try{const order=await SP.trackOrder(id.trim(),phone.trim());if(!order||!order.id)throw new Error("We could not find an order with that reference and phone number. Check both and try again.");lastTrackedOrder={id:id.trim(),phone:phone.trim()};if(result&&result.isConnected&&!$("#myOrdersPage").hidden)result.innerHTML=orderMarkup(order);}
     catch(err){if(error)error.textContent=err.message||"Could not retrieve this order.";if(result)result.innerHTML="";}
     finally{trackingBusy=false;}
   }
@@ -588,27 +1021,51 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
   async function loadStore(){
     if(loading||busy)return;
     loading=true;
-    try{store=await SP.refresh();loaded=true;cart=SP.readCart().filter(i=>store.products.some(p=>p.id===i.id));SP.writeCart(cart);renderProducts();updateCartCount();if(!$("#cartDrawer").hidden)renderCart();}
+    try{store=await SP.refresh();loaded=true;renderProducts();redrawCart();}
     catch(err){if(!loaded)$("#productGrid").innerHTML='<div class="collection-empty connection-error"><h3>Could not connect to our store.</h3><p>'+SP.esc(err.message)+'</p><button class="gold-button" data-action="retry" type="button">TRY AGAIN</button></div>';else SP.toast(err.message);}
     finally{loading=false;}
   }
   document.addEventListener("click",e=>{
+    const customerAction=e.target.closest("[data-customer-action]");
+    if(customerAction){
+      switch(customerAction.dataset.customerAction){
+        case "register":showCustomerRegister();break;
+        case "login":pendingRecoverySession=null;showCustomerLogin();break;
+        case "forgot":showCustomerForgot();break;
+        case "resend-otp":resendCustomerOtp();break;
+        case "my-orders":SP.closeModal();showMyOrders();break;
+        case "logout":
+          if(cartSaving||cartSyncing||busy){SP.toast("Please wait for your current request to finish.");break;}
+          ordersLoginRequested=false;++ordersEpoch;ordersOwner=null;lastTrackedOrder=null;$("#myOrdersPageBody").innerHTML="";closeCart();hideFullPages();
+          SP.customerLogout().catch(err=>SP.toast(err.message||"Could not log out from the server.")).finally(async()=>{cart=[];cartReady=false;await syncAccountCart();SP.toast("You have logged out.");showCustomerLogin();});
+          break;
+      }
+      return;
+    }
     const heroPrev=e.target.closest("[data-hero-prev]");if(heroPrev){nextHeroSlide(-1);return;}
     const heroNext=e.target.closest("[data-hero-next]");if(heroNext){nextHeroSlide(1);return;}
     const heroDot=e.target.closest("[data-hero-dot]");if(heroDot){document.querySelectorAll("[data-sp-edit-selected]").forEach(el=>el.removeAttribute("data-sp-edit-selected"));renderHeroSlide(Number(heroDot.dataset.heroDot)||0);return;}
     const cat=e.target.closest("[data-category]");if(cat){category=cat.dataset.category;renderProducts();return;}
     const fulfill=e.target.closest("[data-fulfilment]");if(fulfill){fulfilment=fulfill.dataset.fulfilment;updateCheckoutFulfilment();return;}
+    const productCard=e.target.closest("[data-product-card]");
+    if(productCard&&!e.target.closest("button,a,input,select,textarea,[data-action]")){
+      showDetails(productCard.dataset.productCard);
+      return;
+    }
     const action=e.target.closest("[data-action]");if(!action)return;
     const id=action.dataset.id;
     switch(action.dataset.action){
       case "retry":loadStore();break;
       case "add":addToCart(id);break;
       case "details":showDetails(id);break;
-      case "detail-add":addToCart(id);$("#detailCartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);break;
-      case "detail-order":if(!cart.some(item=>item.id===id))addToCart(id);showCheckout();break;
+      case "detail-add":addToCart(id);break;
+      case "detail-order":if(cartEditable()){if(cart.some(item=>item.id===id))showCheckout();else addToCart(id).then(ok=>{if(ok)showCheckout();});}else SP.toast("Please wait for your shopping bag to load.");break;
       case "modal-add":addToCart(id);SP.closeModal();break;
       case "qty":changeQty(id,Number(action.dataset.delta));break;
-      case "remove":cart=cart.filter(x=>x.id!==id);SP.writeCart(cart);renderCart();break;
+      case "remove":commitCart(cart.filter(x=>x.id!==id));break;
+      case "retry-bag":syncAccountCart(true);break;
+      case "refresh-orders":refreshMyOrders();break;
+      case "login-for-orders":ordersLoginRequested=true;showCustomerLogin();break;
       case "checkout":showCheckout();break;
       case "open-cart":hideFullPages();openCart();break;
       case "checkout-back":hideFullPages();openCart();break;
@@ -619,21 +1076,29 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     }
   });
   document.addEventListener("submit",e=>{
+    if(e.target.id==="customerLoginForm"){e.preventDefault();submitCustomerLogin(e.target);return;}
+    if(e.target.id==="customerRegisterForm"){e.preventDefault();submitCustomerRegister(e.target);return;}
+    if(e.target.id==="customerOtpForm"){e.preventDefault();submitCustomerOtp(e.target);return;}
+    if(e.target.id==="customerForgotForm"){e.preventDefault();submitCustomerForgot(e.target);return;}
+    if(e.target.id==="customerNewPasswordForm"){e.preventDefault();submitCustomerNewPassword(e.target);return;}
     if(e.target.id==="checkoutForm"){e.preventDefault();if(e.target.reportValidity())placeOrder(e.target);return;}
     if(e.target.id==="trackOrderForm"){e.preventDefault();if(e.target.reportValidity())checkOrder(e.target.elements.orderId.value,e.target.elements.phone.value);}
   });
   $("#openCart").addEventListener("click",openCart);$("#mobileCartButton").addEventListener("click",()=>{ $("#mobileNav").classList.remove("open");openCart();});
+  $("#customerAccountButton").addEventListener("click",showCustomerAccount);
+  $("#mobileCustomerAccountButton").addEventListener("click",()=>{$("#mobileNav").classList.remove("open");showCustomerAccount();});
+  $("#footerCustomerAccount").addEventListener("click",showCustomerAccount);
   $("#openMyOrders").addEventListener("click",()=>showMyOrders());$("#mobileMyOrdersButton").addEventListener("click",()=>{$("#mobileNav").classList.remove("open");showMyOrders();});$("#footerMyOrders").addEventListener("click",()=>showMyOrders());
   $("#footerOpenCart").addEventListener("click",openCart);$("#closeCart").addEventListener("click",closeCart);$("#drawerBackdrop").addEventListener("click",closeCart);
   $("#closeModal").addEventListener("click",SP.closeModal);$("#modalBackdrop").addEventListener("click",e=>{if(e.target.id==="modalBackdrop")SP.closeModal();});
   $("#productSearch").addEventListener("input",renderProducts);
   $("#mobileMenuButton").addEventListener("click",()=>$("#mobileNav").classList.toggle("open"));
   $$("#mobileNav a").forEach(a=>a.addEventListener("click",()=>$("#mobileNav").classList.remove("open")));
-  window.addEventListener("focus",loadStore);
-  document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadStore();if(!$("#myOrdersPage").hidden&&lastTrackedOrder)checkOrder(lastTrackedOrder.id,lastTrackedOrder.phone);}});
-  setInterval(()=>{if(document.hidden)return;loadStore();if(!$("#myOrdersPage").hidden&&lastTrackedOrder)checkOrder(lastTrackedOrder.id,lastTrackedOrder.phone);},10000);
+  window.addEventListener("focus",()=>{loadStore();if(!cartMatches())syncAccountCart();});
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadStore();if(!$("#myOrdersPage").hidden){if(ordersOwner)refreshMyOrders();else if(lastTrackedOrder)checkOrder(lastTrackedOrder.id,lastTrackedOrder.phone);}}});
+  setInterval(()=>{if(document.hidden)return;loadStore();if(!$("#myOrdersPage").hidden){if(ordersOwner)refreshMyOrders();else if(lastTrackedOrder)checkOrder(lastTrackedOrder.id,lastTrackedOrder.phone);}},10000);
   $("#currentYear").textContent=new Date().getFullYear();
-  renderHomepageContent(DEFAULT_HOMEPAGE_CONTENT);showIntro();updateCartCount();SP.observeReveals();loadStore();loadPublishedHomepage();
+  showIntro();renderHomepageContent(DEFAULT_HOMEPAGE_CONTENT);updateCartCount();SP.observeReveals();syncAccountCart();loadStore();loadPublishedHomepage();
   heroSliderTimer=setInterval(()=>nextHeroSlide(1),6500);
   setInterval(loadPublishedHomepage,10000);
 })();
