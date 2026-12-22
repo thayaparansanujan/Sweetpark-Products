@@ -129,6 +129,13 @@ body.sp-editor-mode [data-sp-edit-selected]{outline:2px solid var(--gold2)!impor
 /* FIX: Customer login/register modal must sit above product, checkout and cart layers. */
 #modalBackdrop { z-index: 1200 !important; }
 #modalBackdrop .content-modal { z-index: 1201; }
+
+/* Consistent square product images on all screen sizes */
+.product-image-wrap { width:100%; height:auto; aspect-ratio:1 / 1; }
+.product-image-wrap img { width:100%; height:100%; object-fit:contain; object-position:center; }
+.product-card:hover .product-image-wrap img { transform:none; }
+.detail-photo, .full-product-photo { display:block; width:100%; height:auto; aspect-ratio:1 / 1; max-height:none; object-fit:contain; object-position:center; }
+.detail-photo-placeholder { display:grid; }
 </style>
 </head>
 <body class="customer-page">
@@ -333,7 +340,7 @@ async function list(table,params,auth){
     all.push(...rows);if(rows.length<500)break;
   }return all;
 }
-const mapProduct=p=>({id:p.id,name:p.name,price:Number(p.price),category:p.category,description:p.description,ingredients:p.ingredients,image:safeImage(p.image_url),featured:p.featured,active:p.active});
+const mapProduct=p=>({id:p.id,variantGroup:p.variant_group,variantLabel:p.variant_label,baseName:p.base_name,name:p.name,price:Number(p.price),category:p.category,description:p.description,ingredients:p.ingredients,image:safeImage(p.image_url),featured:p.featured,active:p.active});
 const mapCategory=c=>({id:c.id,name:c.name,image:safeImage(c.image_url),active:c.active!==false,sortOrder:Number(c.sort_order||0)});
 const mapOrder=o=>({id:o.id,createdAt:o.created_at,customer:{name:o.customer_name,phone:o.customer_phone,address:o.customer_address},note:o.note,fulfilment:o.fulfilment,items:o.items,subtotal:Number(o.subtotal),deliveryFee:Number(o.delivery_fee),deliveryFeePending:o.delivery_fee_pending,total:Number(o.total),status:o.status});
 async function refresh(asAdmin=false){
@@ -760,10 +767,12 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
     if(category!=="all"&&!categories.some(c=>c.value===category))category="all";
     $("#categoryList").innerHTML=[{value:"all",label:"All",image:""},...categories].map(c=>`<button class="category-chip ${category===c.value?"active":""}" type="button" data-category="${SP.esc(c.value)}">${c.image?`<img class="category-chip-image" src="${SP.esc(c.image)}" alt="" loading="lazy">`:'<span class="category-chip-placeholder" aria-hidden="true">✦</span>'}<span>${SP.esc(c.label)}</span></button>`).join("");
   }
+  function variantsFor(p){return p?.variantGroup?store.products.filter(x=>x.variantGroup===p.variantGroup).sort((a,b)=>a.price-b.price):[];}
   function renderProducts(){
     if(!loaded)return;
     const query=$("#productSearch").value.trim().toLowerCase();
-    const items=store.products.filter(p=>(category==="all"||p.category===category)&&(!query||[p.name,p.category,p.description,p.ingredients].join(" ").toLowerCase().includes(query)));
+    const matches=store.products.filter(p=>(category==="all"||p.category===category)&&(!query||[p.name,p.category,p.description,p.ingredients].join(" ").toLowerCase().includes(query)));
+    const seen=new Set();const items=matches.filter(p=>{if(!p.variantGroup)return true;if(seen.has(p.variantGroup))return false;seen.add(p.variantGroup);return true;}).map(p=>variantsFor(p)[0]||p);
     const grid=$("#productGrid");
     if(!items.length){
       grid.innerHTML=`<div class="collection-empty"><span class="empty-ornament">✦</span><h3>${store.products.length?"No matching products":"Our collection is being prepared."}</h3><p>${store.products.length?"Try a different search or category.":"Please visit again soon. SWEETPARK's products will appear here."}</p></div>`;
@@ -771,8 +780,8 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
       grid.innerHTML=items.map((p,i)=>`<article class="product-card reveal ${i%3===1?"delay-1":i%3===2?"delay-2":""}" data-product-card="${SP.esc(p.id)}" data-sp-edit-key="product:${SP.esc(p.id)}" data-sp-edit-type="product" data-sp-edit-label="Edit product: ${SP.esc(p.name)}">
         <div class="product-image-wrap">${imageMarkup(p)}${p.featured?'<span class="product-ribbon">SWEETPARK favourite</span>':""}</div>
         <div class="product-card-body"><div class="product-category">${SP.esc(p.category||"SWEETPARK collection")}</div>
-          <h3>${SP.esc(p.name)}</h3><p class="product-description">${SP.esc(p.description||"Discover the details of this SWEETPARK product.")}</p>
-          <div class="product-card-foot"><span class="product-price">${SP.money(p.price)}</span><button class="add-button" type="button" data-action="add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button></div>
+          <h3>${SP.esc(p.baseName||p.name)}</h3><p class="product-description">${SP.esc(p.description||"Discover the details of this SWEETPARK product.")}</p>
+          <div class="product-card-foot"><span class="product-price">${p.variantGroup?"From ":""}${SP.money(p.price)}</span><button class="add-button" type="button" data-action="${p.variantGroup?"details":"add"}" data-id="${SP.esc(p.id)}">${p.variantGroup?"SELECT SIZE":"ADD TO BAG +"}</button></div>
           <button class="details-button" type="button" data-action="details" data-id="${SP.esc(p.id)}">VIEW PRODUCT DETAILS</button>
         </div></article>`).join("");
     }
@@ -834,8 +843,9 @@ window.SweetPark={esc,safeImage,readStore,readCart,writeCart,money,makeId,toast,
   function showDetails(id){
     const p=store.products.find(x=>x.id===id);if(!p)return;
     $("#detailCartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
-    $("#productPageBody").innerHTML=`<div class="full-product"><div>${p.image?`<img class="full-product-photo" src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}">`:'<div class="full-product-photo detail-photo-placeholder">SWEETPARK</div>'}</div><div class="full-product-copy"><div class="eyebrow">${SP.esc(p.category||"SWEETPARK COLLECTION")}</div><h1>${SP.esc(p.name)}</h1><div class="product-price">${SP.money(p.price)}</div><h3>Description</h3><p>${SP.esc(p.description||"Details will be added soon.")}</p><h3>Ingredients</h3><p>${SP.esc(p.ingredients||"Please contact SWEETPARK for ingredient information.")}</p><div class="full-product-actions"><button class="outline-button" type="button" data-action="detail-add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button><button class="gold-button" type="button" data-action="detail-order" data-id="${SP.esc(p.id)}">ORDER NOW →</button></div></div></div>`;
+    $("#productPageBody").innerHTML=`<div class="full-product"><div>${p.image?`<img class="full-product-photo" src="${SP.esc(p.image)}" alt="${SP.esc(p.name)}">`:'<div class="full-product-photo detail-photo-placeholder">SWEETPARK</div>'}</div><div class="full-product-copy"><div class="eyebrow">${SP.esc(p.category||"SWEETPARK COLLECTION")}</div><h1>${SP.esc(p.baseName||p.name)}</h1><div class="product-price">${SP.money(p.price)}</div>${p.variantGroup?`<div class="form-field"><label for="variantSelect">Select quantity / size</label><select id="variantSelect" style="padding:12px;width:100%">${variantsFor(p).map(v=>`<option value="${SP.esc(v.id)}" ${v.id===p.id?"selected":""}>${SP.esc(v.variantLabel)} — ${SP.money(v.price)}</option>`).join("")}</select></div>`:""}<h3>Description</h3><p>${SP.esc(p.description||"Details will be added soon.")}</p><h3>Ingredients</h3><p>${SP.esc(p.ingredients||"Please contact SWEETPARK for ingredient information.")}</p><div class="full-product-actions"><button class="outline-button" type="button" data-action="detail-add" data-id="${SP.esc(p.id)}">ADD TO BAG +</button><button class="gold-button" type="button" data-action="detail-order" data-id="${SP.esc(p.id)}">ORDER NOW →</button></div></div></div>`;
     showFullPage("productPage");
+    const select=$("#variantSelect");if(select)select.addEventListener("change",()=>showDetails(select.value));
   }
   async function showCheckout(){
     if(!await ensureCustomerReady({type:"checkout"}))return;
